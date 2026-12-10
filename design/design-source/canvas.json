@@ -1,0 +1,20 @@
+{
+  "v": 3,
+  "createdOnFiles": { "v": 1, "at": "2026-10-23T19:10:00Z" },
+  "title": "Career Guidance Website",
+  "launch": { "view": "canvas" },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": { "x": 0, "y": 0, "w": 1280, "h": 2440, "title": "1 · Home", "expand": "fill", "is_interactive": true },
+    "Assessment.dc.html": { "x": 1360, "y": 0, "w": 1280, "h": 900, "title": "2 · Assessment", "expand": "fill", "is_interactive": true },
+    "Results.dc.html": { "x": 2720, "y": 0, "w": 1280, "h": 1180, "title": "3 · Results", "expand": "fill", "is_interactive": true },
+    "Compare.dc.html": { "x": 4080, "y": 0, "w": 1280, "h": 1060, "title": "4 · Compare degrees", "expand": "fill", "is_interactive": true },
+    "Roadmap.dc.html": { "x": 5440, "y": 0, "w": 1280, "h": 1720, "title": "5 · Your roadmap", "expand": "fill", "is_interactive": true },
+    "Verify.dc.html": { "x": 6800, "y": 0, "w": 1280, "h": 1300, "title": "6 · Verify a career", "expand": "fill", "is_interactive": true }
+  },
+  "order": ["Main.dc.html", "Assessment.dc.html", "Results.dc.html", "Compare.dc.html", "Roadmap.dc.html", "Verify.dc.html"],
+  "notes": {
+    "title": { "x": 0, "y": -300, "text": "Raahnuma: student career guidance, web MVP key screens", "kind": "title1", "maxW": 8080 }
+  },
+  "designSystems": []
+}

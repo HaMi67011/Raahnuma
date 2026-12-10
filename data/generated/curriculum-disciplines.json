@@ -1,0 +1,4858 @@
+[
+  {
+    "id": "curr_acca",
+    "name": "ACCA (Chartered Certified Accountant)",
+    "revision_year": 2026,
+    "degree_levels": [
+      "Professional Qualification"
+    ],
+    "curriculum_url": "https://www.accaglobal.com/pk/en/qualifications/glance/acca/how.html",
+    "draft": false,
+    "canonical_key": "acca",
+    "aliases": [
+      "ACCA",
+      "ACCA (Chartered Certified Accountant)",
+      "Association of Chartered Certified Accountants"
+    ],
+    "trust": {
+      "source_url": "https://www.accaglobal.com/pk/en/qualifications/glance/acca/how.html",
+      "source_title": "ACCA Global — The ACCA Qualification",
+      "last_verified": "2026-12-04T23:31:12.166Z",
+      "retrieved_on": "2026-12-04T23:31:12.166Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Extracted live from ACCA Global official qualification structure (3 exam stages + Ethics module + 36 months Practical Experience Requirement).",
+      "snapshot_ref": "02e97f9dfa620993f1ed016fc42a9f0dd2fe796fdc2af03bf971a2bcba6c9163"
+    },
+    "revision_history": [
+      {
+        "name": "ACCA (Chartered Certified Accountant)",
+        "revision_year": 2026,
+        "curriculum_url": "https://www.accaglobal.com/pk/en/qualifications/glance/acca/how.html",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_accounting_and_finance",
+    "name": "Accounting & Finance",
+    "revision_year": null,
+    "degree_levels": [
+      "BS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "accounting_and_finance",
+    "aliases": [
+      "Accounting & Finance",
+      "Accounting and Finance",
+      "BS A&F",
+      "BSAF"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:43:49.608Z",
+      "retrieved_on": "2026-12-04T22:43:49.608Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Accounting & Finance",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_aerospace_engineering",
+    "name": "Aerospace Engineering",
+    "revision_year": 2014,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Aerospace-booklet-final-f.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "aerospace_engineering",
+    "aliases": [
+      "Aerospace Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Aerospace Engineering",
+        "revision_year": 2014,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Aerospace-booklet-final-f.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_agricultural_chemistry",
+    "name": "Agricultural Chemistry",
+    "revision_year": 2014,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Agriculture-Chemistry-2015-final.docx",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "agricultural_chemistry",
+    "aliases": [
+      "Agricultural Chemistry",
+      "Agriculture Chemistry"
+    ],
+    "revision_history": [
+      {
+        "name": "Agricultural Chemistry",
+        "revision_year": 2014,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Agriculture-Chemistry-2015-final.docx",
+        "draft": false
+      },
+      {
+        "name": "Agriculture Chemistry",
+        "revision_year": 2009,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2009-2010/Agriculture-Chemistry-2010.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_agricultural_economics",
+    "name": "Agricultural Economics",
+    "revision_year": 2013,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Agriculture%20Economics.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "agricultural_economics",
+    "aliases": [
+      "Agricultural Economics",
+      "Agriculture Economics"
+    ],
+    "revision_history": [
+      {
+        "name": "Agricultural Economics",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Agriculture%20Economics.pdf",
+        "draft": false
+      },
+      {
+        "name": "Agriculture Economics",
+        "revision_year": 2009,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2009-2010/Agricultural-Economics-2010.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_agricultural_engineering",
+    "name": "Agricultural Engineering",
+    "revision_year": 2014,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Draft%20Curriculum%20of%20Agricultural%20Engineering%20(1).doc",
+    "draft": true,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "agricultural_engineering",
+    "aliases": [
+      "Agricultural Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Agricultural Engineering",
+        "revision_year": 2014,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Draft%20Curriculum%20of%20Agricultural%20Engineering%20(1).doc",
+        "draft": true
+      }
+    ]
+  },
+  {
+    "id": "curr_agricultural_extension",
+    "name": "Agricultural Extension Education",
+    "revision_year": 2014,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Final%20Curriculum%20Agricultural%20Extension%20Education.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "agricultural_extension",
+    "aliases": [
+      "Agricultural Extension Education",
+      "Agriculture Extension"
+    ],
+    "revision_history": [
+      {
+        "name": "Agricultural Extension Education",
+        "revision_year": 2014,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Final%20Curriculum%20Agricultural%20Extension%20Education.pdf",
+        "draft": false
+      },
+      {
+        "name": "Agriculture Extension",
+        "revision_year": 2009,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2009-2010/Agriculture-Extension-2010.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_agriculture",
+    "name": "Agriculture",
+    "revision_year": 2025,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/AGRICULTURE.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "agriculture",
+    "aliases": [
+      "Agriculture"
+    ],
+    "revision_history": [
+      {
+        "name": "Agriculture",
+        "revision_year": 2025,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/AGRICULTURE.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_agronomy",
+    "name": "Agronomy",
+    "revision_year": 2017,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2017-2018/CURRICULUM%20OF%20AGRONOMY.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "agronomy",
+    "aliases": [
+      "Agronomy"
+    ],
+    "revision_history": [
+      {
+        "name": "Agronomy",
+        "revision_year": 2017,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2017-2018/CURRICULUM%20OF%20AGRONOMY.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_allied_health_sciences",
+    "name": "Allied Health Sciences",
+    "revision_year": 2025,
+    "degree_levels": [
+      "BS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Allied-Health-Sciences.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "allied_health_sciences",
+    "aliases": [
+      "Allied Health Sciences"
+    ],
+    "revision_history": [
+      {
+        "name": "Allied Health Sciences",
+        "revision_year": 2025,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Allied-Health-Sciences.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_anesthesia_technology",
+    "name": "Anesthesia Technology",
+    "revision_year": null,
+    "degree_levels": [
+      "BS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "anesthesia_technology",
+    "aliases": [
+      "Anaesthesia Technology",
+      "Anesthesia Technology"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:58:38.945Z",
+      "retrieved_on": "2026-12-04T22:58:38.945Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Anesthesia Technology",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_arabic",
+    "name": "Arabic",
+    "revision_year": 2013,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Arabic%20Language-web-draft.docx",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "arabic",
+    "aliases": [
+      "Arabic",
+      "Arabic Language"
+    ],
+    "revision_history": [
+      {
+        "name": "Arabic Language",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Arabic%20Language-web-draft.docx",
+        "draft": false
+      },
+      {
+        "name": "Arabic",
+        "revision_year": 2008,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2008-2009/Arabic-2009.zip",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_archaeology",
+    "name": "Archaeology",
+    "revision_year": 2015,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/CURRICULUM%20OF%20ARCHAEOLOGY-Draft.docx",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "archaeology",
+    "aliases": [
+      "Archaeology"
+    ],
+    "revision_history": [
+      {
+        "name": "Archaeology",
+        "revision_year": 2015,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/CURRICULUM%20OF%20ARCHAEOLOGY-Draft.docx",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_architecture",
+    "name": "Architecture",
+    "revision_year": 2024,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Architecture.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "architecture",
+    "aliases": [
+      "Architecture"
+    ],
+    "revision_history": [
+      {
+        "name": "Architecture",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Architecture.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_artificial_intelligence",
+    "name": "Artificial Intelligence",
+    "revision_year": null,
+    "degree_levels": [
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "artificial_intelligence",
+    "aliases": [
+      "Artificial Intelligence",
+      "BS (AI)",
+      "BS AI",
+      "BSAI"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:43:49.608Z",
+      "retrieved_on": "2026-12-04T22:43:49.608Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Artificial Intelligence",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_avionic_engineering",
+    "name": "Avionic Engineering",
+    "revision_year": 2011,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/Avionic-2011-12.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "avionic_engineering",
+    "aliases": [
+      "Avionic Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Avionic Engineering",
+        "revision_year": 2011,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/Avionic-2011-12.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_b_tech",
+    "name": "B-Tech",
+    "revision_year": 2015,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/BTech-Final%20for%20web.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "b_tech",
+    "aliases": [
+      "B-Tech"
+    ],
+    "revision_history": [
+      {
+        "name": "B-Tech",
+        "revision_year": 2015,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/BTech-Final%20for%20web.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_bds",
+    "name": "BDS (PMDC)",
+    "revision_year": 2010,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2010-2011/Draft-BDS-2011.pdf",
+    "draft": true,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "bds",
+    "aliases": [
+      "Bachelor of Dental Surgery",
+      "BDS",
+      "BDS (PMDC)"
+    ],
+    "revision_history": [
+      {
+        "name": "BDS",
+        "revision_year": 2010,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2010-2011/Draft-BDS-2011.pdf",
+        "draft": true
+      }
+    ]
+  },
+  {
+    "id": "curr_bhms",
+    "name": "BHMS",
+    "revision_year": 2009,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2009-2010/BHMS-2010.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "bhms",
+    "aliases": [
+      "BHMS"
+    ],
+    "revision_history": [
+      {
+        "name": "BHMS",
+        "revision_year": 2009,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2009-2010/BHMS-2010.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_biochemistry",
+    "name": "Biochemistry",
+    "revision_year": 2024,
+    "degree_levels": [
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Biochemistry-Curriculum.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "biochemistry",
+    "aliases": [
+      "Biochemistry"
+    ],
+    "revision_history": [
+      {
+        "name": "Biochemistry",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Biochemistry-Curriculum.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_bioinformatics",
+    "name": "Bioinformatics",
+    "revision_year": 2025,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MPhil",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Bioinformatics.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "bioinformatics",
+    "aliases": [
+      "Bioinformatics"
+    ],
+    "revision_history": [
+      {
+        "name": "Bioinformatics",
+        "revision_year": 2025,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Bioinformatics.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_biology",
+    "name": "Biology",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Biology.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "biology",
+    "aliases": [
+      "Biology"
+    ],
+    "revision_history": [
+      {
+        "name": "Biology",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Biology.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_biomedical_engineering",
+    "name": "Biomedical Engineering",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/BIOMEDICAL-ENGG.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "biomedical_engineering",
+    "aliases": [
+      "Bio-Medical Engineering",
+      "Biomedical Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Bio-Medical Engineering",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/BIOMEDICAL-ENGG.pdf",
+        "draft": false
+      },
+      {
+        "name": "Biomedical Engineering",
+        "revision_year": 2011,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/Biomedical.Engineering-2011-12.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_biotechnology",
+    "name": "Biotechnology",
+    "revision_year": 2023,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2023-2024/Biotechnology-2024.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "biotechnology",
+    "aliases": [
+      "Biotechnology"
+    ],
+    "revision_history": [
+      {
+        "name": "Biotechnology",
+        "revision_year": 2023,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2023-2024/Biotechnology-2024.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_botany",
+    "name": "Botany",
+    "revision_year": 2023,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2023-2024/Botany%20AD%20BS%20MS%20Botany.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "botany",
+    "aliases": [
+      "Botany"
+    ],
+    "revision_history": [
+      {
+        "name": "Botany",
+        "revision_year": 2023,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2023-2024/Botany%20AD%20BS%20MS%20Botany.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_business_and_information_technology",
+    "name": "Business & Information Technology (BBIT)",
+    "revision_year": null,
+    "degree_levels": [
+      "BS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "business_and_information_technology",
+    "aliases": [
+      "BBIT",
+      "Business & Information Technology",
+      "Business & Information Technology (BBIT)",
+      "Business and Information Technology"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:58:38.945Z",
+      "retrieved_on": "2026-12-04T22:58:38.945Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Business & Information Technology (BBIT)",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_business_administration",
+    "name": "Business Administration",
+    "revision_year": 2011,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/BusinessAdmin-2012.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "business_administration",
+    "aliases": [
+      "Bachelor of Business Administration (BBA)",
+      "BBA",
+      "Business Administration",
+      "MBA"
+    ],
+    "revision_history": [
+      {
+        "name": "Business Administration",
+        "revision_year": 2011,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/BusinessAdmin-2012.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_business_analytics",
+    "name": "Business Analytics",
+    "revision_year": null,
+    "degree_levels": [
+      "BS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "business_analytics",
+    "aliases": [
+      "Business Analytics"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:43:49.608Z",
+      "retrieved_on": "2026-12-04T22:43:49.608Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Business Analytics",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_business_and_management_studies",
+    "name": "Business and Management Studies",
+    "revision_year": 2025,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Business-Management-Studies.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "business_and_management_studies",
+    "aliases": [
+      "Business and Management Studies"
+    ],
+    "revision_history": [
+      {
+        "name": "Business and Management Studies",
+        "revision_year": 2025,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Business-Management-Studies.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_chartered_accountancy",
+    "name": "Chartered Accountancy (CA - ICAP)",
+    "revision_year": null,
+    "degree_levels": [
+      "Professional Qualification"
+    ],
+    "curriculum_url": "https://www.icap.org.pk/",
+    "draft": false,
+    "canonical_key": "chartered_accountancy",
+    "aliases": [
+      "CA",
+      "CA Pakistan",
+      "Chartered Accountancy",
+      "Chartered Accountancy (CA - ICAP)",
+      "ICAP"
+    ],
+    "trust": {
+      "source_url": "https://www.icap.org.pk/",
+      "source_title": "Institute of Chartered Accountants of Pakistan (ICAP)",
+      "last_verified": "2026-12-04T23:31:12.166Z",
+      "retrieved_on": "2026-12-04T23:31:12.166Z",
+      "verified_by": "official-source-pipeline",
+      "status": "UNVERIFIED",
+      "confidence": "low",
+      "notes": "Official ICAP website (icap.org.pk) returned a TLS/502 error during automated fetch; registered for annual refresh without fabricating syllabus facts."
+    },
+    "revision_history": [
+      {
+        "name": "Chartered Accountancy (CA - ICAP)",
+        "revision_year": null,
+        "curriculum_url": "https://www.icap.org.pk/",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_chemical_engineering",
+    "name": "Chemical Engineering",
+    "revision_year": 2015,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/Chemical%20Engineering-Draft.docx",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "chemical_engineering",
+    "aliases": [
+      "Chemical Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Chemical Engineering",
+        "revision_year": 2015,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/Chemical%20Engineering-Draft.docx",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_chemistry",
+    "name": "Chemistry",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Chemistry.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "chemistry",
+    "aliases": [
+      "Chemistry"
+    ],
+    "revision_history": [
+      {
+        "name": "Chemistry",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Chemistry.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_city_and_regional_planning",
+    "name": "City & Regional Planning",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/CITY%20REGIONAL%20PLANNING.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "city_and_regional_planning",
+    "aliases": [
+      "City & Regional Planning"
+    ],
+    "revision_history": [
+      {
+        "name": "City & Regional Planning",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/CITY%20REGIONAL%20PLANNING.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_civil_engineering",
+    "name": "Civil Engineering",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/CIVIL-ENGINEERING.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "civil_engineering",
+    "aliases": [
+      "Civil Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Civil Engineering",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/CIVIL-ENGINEERING.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_commerce",
+    "name": "Commerce",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Commerce.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "commerce",
+    "aliases": [
+      "Commerce"
+    ],
+    "revision_history": [
+      {
+        "name": "Commerce",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Commerce.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_computer_engineering",
+    "name": "Computer Engineering",
+    "revision_year": 2014,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/CURRICULUM%20OF%20COMPUTER%20ENGINERING-Draft.docx",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "computer_engineering",
+    "aliases": [
+      "Computer Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Computer Engineering",
+        "revision_year": 2014,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/CURRICULUM%20OF%20COMPUTER%20ENGINERING-Draft.docx",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_computer_science",
+    "name": "Computer Science",
+    "revision_year": 2025,
+    "degree_levels": [
+      "BS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/COMPUTER-SCIENCE.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "computer_science",
+    "aliases": [
+      "Computer Science"
+    ],
+    "revision_history": [
+      {
+        "name": "Computer Science",
+        "revision_year": 2025,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/COMPUTER-SCIENCE.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_computer_science_software_eng_and_information_technology",
+    "name": "Computer Science, Software Eng. and Information Technology",
+    "revision_year": 2008,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2008-2009/CS,%20SE%20and%20IT%20Booklet%202009.zip",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "computer_science_software_eng_and_information_technology",
+    "aliases": [
+      "Computer Science, Software Eng. and Information Technology"
+    ],
+    "revision_history": [
+      {
+        "name": "Computer Science, Software Eng. and Information Technology",
+        "revision_year": 2008,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2008-2009/CS,%20SE%20and%20IT%20Booklet%202009.zip",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_computing_disciplines",
+    "name": "Computing Disciplines",
+    "revision_year": 2023,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2022-2023/Computing-Disciplines.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "computing_disciplines",
+    "aliases": [
+      "Computing Disciplines"
+    ],
+    "revision_history": [
+      {
+        "name": "Computing Disciplines",
+        "revision_year": 2023,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2022-2023/Computing-Disciplines.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_criminology",
+    "name": "Criminology",
+    "revision_year": 2011,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/Criminology-2011-12.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "criminology",
+    "aliases": [
+      "Criminology"
+    ],
+    "revision_history": [
+      {
+        "name": "Criminology",
+        "revision_year": 2011,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/Criminology-2011-12.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_crop_physiology",
+    "name": "Crop Physiology",
+    "revision_year": 2017,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2017-2018/Crop-Physiology.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "crop_physiology",
+    "aliases": [
+      "Crop Physiology"
+    ],
+    "revision_history": [
+      {
+        "name": "Crop Physiology",
+        "revision_year": 2017,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2017-2018/Crop-Physiology.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_cyber_security",
+    "name": "Cyber Security",
+    "revision_year": 2025,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/CYBER-SECURITY.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "cyber_security",
+    "aliases": [
+      "Cyber Security"
+    ],
+    "revision_history": [
+      {
+        "name": "Cyber Security",
+        "revision_year": 2025,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/CYBER-SECURITY.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_data_science",
+    "name": "Data Science",
+    "revision_year": null,
+    "degree_levels": [
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "data_science",
+    "aliases": [
+      "BS DS",
+      "BSDS",
+      "Data Science",
+      "Data Sciences"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:43:49.608Z",
+      "retrieved_on": "2026-12-04T22:43:49.608Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Data Science",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_dental_technology",
+    "name": "Dental Technology",
+    "revision_year": null,
+    "degree_levels": [
+      "BS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "dental_technology",
+    "aliases": [
+      "Dental Hygiene",
+      "Dental Technology"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:58:38.945Z",
+      "retrieved_on": "2026-12-04T22:58:38.945Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Dental Technology",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_digital_marketing",
+    "name": "Digital Marketing",
+    "revision_year": null,
+    "degree_levels": [
+      "BS",
+      "AD"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "digital_marketing",
+    "aliases": [
+      "Digital Marketing"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:58:38.945Z",
+      "retrieved_on": "2026-12-04T22:58:38.945Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Digital Marketing",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_disaster_management",
+    "name": "Disaster Management",
+    "revision_year": 2017,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2017-2018/CURRICULUM%20OF%20DISASTER%20MANAGEMENT.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "disaster_management",
+    "aliases": [
+      "Disaster Management"
+    ],
+    "revision_history": [
+      {
+        "name": "Disaster Management",
+        "revision_year": 2017,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2017-2018/CURRICULUM%20OF%20DISASTER%20MANAGEMENT.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_doctor_of_pharmacy",
+    "name": "Doctor of Pharmacy (Pharm-D)",
+    "revision_year": 2024,
+    "degree_levels": [
+      "Pharm.D"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Pharm.D.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "doctor_of_pharmacy",
+    "aliases": [
+      "Doctor of Pharmacy",
+      "Doctor of Pharmacy (Pharm-D)",
+      "Pharm-D",
+      "Pharm.D",
+      "Pharmacy",
+      "PharmD"
+    ],
+    "revision_history": [
+      {
+        "name": "Doctor of Pharmacy",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Pharm.D.pdf",
+        "draft": false
+      },
+      {
+        "name": "Pharmacy",
+        "revision_year": 2010,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2010-2011/Pharmacy-2010-11(Revised).pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_doctor_of_physical_therapy",
+    "name": "Doctor of Physical Therapy (DPT)",
+    "revision_year": 2024,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/DPT.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "doctor_of_physical_therapy",
+    "aliases": [
+      "Doctor of Physical Therapy",
+      "Doctor of Physical Therapy (DPT)",
+      "Doctor of Physiotherapy",
+      "DPT",
+      "Physical Therapy"
+    ],
+    "revision_history": [
+      {
+        "name": "Doctor of Physical Therapy",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/DPT.pdf",
+        "draft": false
+      },
+      {
+        "name": "Physical Therapy",
+        "revision_year": 2010,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2010-2011/PhysicalTherapy-2010.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_dvm",
+    "name": "DVM",
+    "revision_year": 2013,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/DVM%20Curriculum-booklet%20%20(Draft).docx",
+    "draft": true,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "dvm",
+    "aliases": [
+      "DVM",
+      "DVM Curriculum"
+    ],
+    "revision_history": [
+      {
+        "name": "DVM Curriculum",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/DVM%20Curriculum-booklet%20%20(Draft).docx",
+        "draft": true
+      },
+      {
+        "name": "DVM",
+        "revision_year": 2009,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2009-2010/DVM-2010.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_eastern_medicine",
+    "name": "Eastern Medicine",
+    "revision_year": 2014,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Eastern%20Medicine-2015-final.doc",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "eastern_medicine",
+    "aliases": [
+      "Eastern Medicine"
+    ],
+    "revision_history": [
+      {
+        "name": "Eastern Medicine",
+        "revision_year": 2014,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Eastern%20Medicine-2015-final.doc",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_economics",
+    "name": "Economics",
+    "revision_year": 2017,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2017-2018/CURRICULUM%20OF%20ECONOMICS.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "economics",
+    "aliases": [
+      "Economics"
+    ],
+    "revision_history": [
+      {
+        "name": "Economics",
+        "revision_year": 2017,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2017-2018/CURRICULUM%20OF%20ECONOMICS.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_education",
+    "name": "Education",
+    "revision_year": 2024,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/EDUCATION.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "education",
+    "aliases": [
+      "Education"
+    ],
+    "revision_history": [
+      {
+        "name": "Education",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/EDUCATION.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_electrical_engineering",
+    "name": "Electrical Engineering",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/ELECTRICAL-ENGINEERING.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "electrical_engineering",
+    "aliases": [
+      "Electrical Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Electrical Engineering",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/ELECTRICAL-ENGINEERING.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_electronic_engineering",
+    "name": "Electronic Engineering",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/ELECTRONICS.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "electronic_engineering",
+    "aliases": [
+      "Electronic Engineering",
+      "Electronics"
+    ],
+    "revision_history": [
+      {
+        "name": "Electronics",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/ELECTRONICS.pdf",
+        "draft": false
+      },
+      {
+        "name": "Electronic Engineering",
+        "revision_year": 2014,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Electronic%20Engineering-Draft.doc",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_energy_systems_engineering",
+    "name": "Energy Systems Engineering",
+    "revision_year": 2017,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2017-2018/Energy-System-Engineering.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "energy_systems_engineering",
+    "aliases": [
+      "Energy System Engineering",
+      "Energy Systems Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Energy System Engineering",
+        "revision_year": 2017,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2017-2018/Energy-System-Engineering.pdf",
+        "draft": false
+      },
+      {
+        "name": "Energy Systems Engineering",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Energy%20System%20Engineering.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_engineering_technologies",
+    "name": "Engineering Technologies",
+    "revision_year": 2015,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/Final%20BSc%20Engineering%20Tech%20Curriculum%2021sept.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "engineering_technologies",
+    "aliases": [
+      "Engineering Technologies"
+    ],
+    "revision_history": [
+      {
+        "name": "Engineering Technologies",
+        "revision_year": 2015,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/Final%20BSc%20Engineering%20Tech%20Curriculum%2021sept.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_english",
+    "name": "English",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/English.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "english",
+    "aliases": [
+      "English",
+      "English Language and Literature",
+      "English Linguistics",
+      "English Literature"
+    ],
+    "revision_history": [
+      {
+        "name": "English",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/English.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_entomology",
+    "name": "Entomology",
+    "revision_year": 2013,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/entomology.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "entomology",
+    "aliases": [
+      "Entomology"
+    ],
+    "revision_history": [
+      {
+        "name": "Entomology",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/entomology.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_environmental_engineering",
+    "name": "Environmental Engineering",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/ENVIRONMENTAL-ENGINEERING.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "environmental_engineering",
+    "aliases": [
+      "Environmental Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Environmental Engineering",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/ENVIRONMENTAL-ENGINEERING.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_environmental_science",
+    "name": "Environmental Science",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Environmental-Science.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "environmental_science",
+    "aliases": [
+      "Environmental Science"
+    ],
+    "revision_history": [
+      {
+        "name": "Environmental Science",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Environmental-Science.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_fashion_design",
+    "name": "Fashion Design",
+    "revision_year": 2014,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/CURRICULUM%20OF%20FASHION%20DESIGN-Draft.docx",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "fashion_design",
+    "aliases": [
+      "Fashion Design"
+    ],
+    "revision_history": [
+      {
+        "name": "Fashion Design",
+        "revision_year": 2014,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/CURRICULUM%20OF%20FASHION%20DESIGN-Draft.docx",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_fintech",
+    "name": "Financial Technology (FinTech)",
+    "revision_year": null,
+    "degree_levels": [
+      "BS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "fintech",
+    "aliases": [
+      "Financial Technology",
+      "Financial Technology (FinTech)",
+      "FinTech"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:43:49.608Z",
+      "retrieved_on": "2026-12-04T22:43:49.608Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Financial Technology (FinTech)",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_fine_arts",
+    "name": "Fine Arts",
+    "revision_year": 2025,
+    "degree_levels": [
+      "AD",
+      "BFA",
+      "MFA"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Fine-Arts.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "fine_arts",
+    "aliases": [
+      "Fine Arts"
+    ],
+    "revision_history": [
+      {
+        "name": "Fine Arts",
+        "revision_year": 2025,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Fine-Arts.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_food_engineering",
+    "name": "Food Engineering",
+    "revision_year": 2017,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2017-2018/CURRICULUM%20OF%20FOOD%20ENGINEERING.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "food_engineering",
+    "aliases": [
+      "Food Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Food Engineering",
+        "revision_year": 2017,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2017-2018/CURRICULUM%20OF%20FOOD%20ENGINEERING.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_food_science_technology",
+    "name": "Food Science & Technology",
+    "revision_year": 2024,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Food%20Science%20%26%20Technology.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "food_science_technology",
+    "aliases": [
+      "Food Science",
+      "Food Science & Technology"
+    ],
+    "revision_history": [
+      {
+        "name": "Food Science & Technology",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Food%20Science%20%26%20Technology.pdf",
+        "draft": false
+      },
+      {
+        "name": "Food Science",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Food%20Science-booklet-DRAFT.docx",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_forestry",
+    "name": "Forestry",
+    "revision_year": 2013,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Forestry-booklet-Draft.doc",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "forestry",
+    "aliases": [
+      "Forestry"
+    ],
+    "revision_history": [
+      {
+        "name": "Forestry",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Forestry-booklet-Draft.doc",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_fresh_water_biology",
+    "name": "Fresh Water Biology",
+    "revision_year": 2015,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/CURRICULUM%20OF%20FRESH%20WATER%20BIOLOGY-Draft.docx",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "fresh_water_biology",
+    "aliases": [
+      "Fresh Water Biology"
+    ],
+    "revision_history": [
+      {
+        "name": "Fresh Water Biology",
+        "revision_year": 2015,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/CURRICULUM%20OF%20FRESH%20WATER%20BIOLOGY-Draft.docx",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_gender_studies",
+    "name": "Gender Studies",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/GENDER-STUDIES.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "gender_studies",
+    "aliases": [
+      "Gender Studies"
+    ],
+    "revision_history": [
+      {
+        "name": "Gender Studies",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/GENDER-STUDIES.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_genetics",
+    "name": "Genetics",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/GENETICS.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "genetics",
+    "aliases": [
+      "Genetics"
+    ],
+    "revision_history": [
+      {
+        "name": "Genetics",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/GENETICS.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_geography",
+    "name": "Geography",
+    "revision_year": 2025,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS",
+      "MPhil"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Geography.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "geography",
+    "aliases": [
+      "Geography"
+    ],
+    "revision_history": [
+      {
+        "name": "Geography",
+        "revision_year": 2025,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Geography.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_geology",
+    "name": "Geology",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Geology.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "geology",
+    "aliases": [
+      "Geology"
+    ],
+    "revision_history": [
+      {
+        "name": "Geology",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Geology.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_health_and_physical_education",
+    "name": "Health and Physical Education",
+    "revision_year": 2013,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/HEALTH-PHYSICAL-EDUCATION-WEB.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "health_and_physical_education",
+    "aliases": [
+      "Health and Physical Education"
+    ],
+    "revision_history": [
+      {
+        "name": "Health and Physical Education",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/HEALTH-PHYSICAL-EDUCATION-WEB.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_history",
+    "name": "History",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/History.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "history",
+    "aliases": [
+      "History"
+    ],
+    "revision_history": [
+      {
+        "name": "History",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/History.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_home_economics",
+    "name": "Home Economics",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Home-Economics.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "home_economics",
+    "aliases": [
+      "Home Economics"
+    ],
+    "revision_history": [
+      {
+        "name": "Home Economics",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Home-Economics.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_horticulture",
+    "name": "Horticulture",
+    "revision_year": 2013,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Horticulture.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "horticulture",
+    "aliases": [
+      "Horticulture"
+    ],
+    "revision_history": [
+      {
+        "name": "Horticulture",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Horticulture.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_human_nutrition_and_dietetics",
+    "name": "Human Nutrition and Dietetics",
+    "revision_year": 2024,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/HUMAN-NUTRITION-DIETETICS.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "human_nutrition_and_dietetics",
+    "aliases": [
+      "Human Nutrition and Dietetics"
+    ],
+    "revision_history": [
+      {
+        "name": "Human Nutrition and Dietetics",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/HUMAN-NUTRITION-DIETETICS.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_industrial_engineering",
+    "name": "Industrial Engineering",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/INDUSTRIAL%20ENGINEERING.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "industrial_engineering",
+    "aliases": [
+      "Industrial Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Industrial Engineering",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/INDUSTRIAL%20ENGINEERING.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_information_technology",
+    "name": "Information Technology",
+    "revision_year": null,
+    "degree_levels": [
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "information_technology",
+    "aliases": [
+      "BS (IT)",
+      "BS IT",
+      "BSIT",
+      "Information Technology"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:43:49.608Z",
+      "retrieved_on": "2026-12-04T22:43:49.608Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Information Technology",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_interior_design",
+    "name": "Interior Design",
+    "revision_year": null,
+    "degree_levels": [
+      "BS",
+      "AD"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "interior_design",
+    "aliases": [
+      "Interior Design"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:58:38.945Z",
+      "retrieved_on": "2026-12-04T22:58:38.945Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Interior Design",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_international_relations",
+    "name": "International Relations",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MPhil"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/International-Relations.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "international_relations",
+    "aliases": [
+      "International Relation",
+      "International Relations"
+    ],
+    "revision_history": [
+      {
+        "name": "International Relations",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/International-Relations.pdf",
+        "draft": false
+      },
+      {
+        "name": "International Relation",
+        "revision_year": 2007,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2007-2008/International%20%20Relations%202008.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_internet_of_things",
+    "name": "Internet of Things (IoT)",
+    "revision_year": null,
+    "degree_levels": [
+      "BS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "internet_of_things",
+    "aliases": [
+      "Internet of Things",
+      "Internet of Things (IoT)",
+      "IoT"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:43:49.608Z",
+      "retrieved_on": "2026-12-04T22:43:49.608Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Internet of Things (IoT)",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_islamic_banking_and_finance",
+    "name": "Islamic Banking & Finance",
+    "revision_year": null,
+    "degree_levels": [
+      "BS",
+      "AD"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "islamic_banking_and_finance",
+    "aliases": [
+      "Islamic Banking & Finance",
+      "Islamic Banking and Finance"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:58:38.945Z",
+      "retrieved_on": "2026-12-04T22:58:38.945Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Islamic Banking & Finance",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_islamic_studies",
+    "name": "Islamic Studies",
+    "revision_year": 2024,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Islamic-Studies.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "islamic_studies",
+    "aliases": [
+      "Islamic Studies"
+    ],
+    "revision_history": [
+      {
+        "name": "Islamic Studies",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Islamic-Studies.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_l_l_m",
+    "name": "L.L.M.",
+    "revision_year": 2005,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2005-2006/LLM%202006.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "l_l_m",
+    "aliases": [
+      "L.L.M."
+    ],
+    "revision_history": [
+      {
+        "name": "L.L.M.",
+        "revision_year": 2005,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2005-2006/LLM%202006.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_law",
+    "name": "Law (LLB)",
+    "revision_year": 2024,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/LLB-Curriculum.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "law",
+    "aliases": [
+      "Curriculum of LLB",
+      "L.L.B",
+      "Law",
+      "Law (LLB)"
+    ],
+    "revision_history": [
+      {
+        "name": "Curriculum of LLB",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/LLB-Curriculum.pdf",
+        "draft": false
+      },
+      {
+        "name": "L.L.B",
+        "revision_year": 2014,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Final%20Curriculum%20%20LLB.pdf",
+        "draft": false
+      },
+      {
+        "name": "Law",
+        "revision_year": 2010,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2010-2011/Law-2010.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_library_information_science",
+    "name": "Library and Information Science",
+    "revision_year": 2024,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Library-Information-Science.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "library_information_science",
+    "aliases": [
+      "Library and Information Science",
+      "Library Science"
+    ],
+    "revision_history": [
+      {
+        "name": "Library and Information Science",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Library-Information-Science.pdf",
+        "draft": false
+      },
+      {
+        "name": "Library Science",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/library%20science-booklet-final.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_m_arch",
+    "name": "M.Arch",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/M.ARCH.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "m_arch",
+    "aliases": [
+      "M.Arch"
+    ],
+    "revision_history": [
+      {
+        "name": "M.Arch",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/M.ARCH.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_management_sciences",
+    "name": "Management Sciences",
+    "revision_year": null,
+    "degree_levels": [
+      "BS",
+      "MS",
+      "PhD"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "management_sciences",
+    "aliases": [
+      "Management Science",
+      "Management Sciences"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:58:38.945Z",
+      "retrieved_on": "2026-12-04T22:58:38.945Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Management Sciences",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_marine_sciences",
+    "name": "Marine Sciences",
+    "revision_year": 2015,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/marine-sciences-Draft.docx",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "marine_sciences",
+    "aliases": [
+      "Marine Science",
+      "Marine Sciences"
+    ],
+    "revision_history": [
+      {
+        "name": "Marine Science",
+        "revision_year": 2015,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/marine-sciences-Draft.docx",
+        "draft": false
+      },
+      {
+        "name": "Marine Sciences",
+        "revision_year": 2010,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2010-2011/MarineScience-2010.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_mass_communication",
+    "name": "Mass Communication",
+    "revision_year": 2012,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2012-2013/Mass%20Communication.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "mass_communication",
+    "aliases": [
+      "Mass Communication"
+    ],
+    "revision_history": [
+      {
+        "name": "Mass Communication",
+        "revision_year": 2012,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2012-2013/Mass%20Communication.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_material_engineering",
+    "name": "Material Engineering",
+    "revision_year": 2007,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2007-2008/Material%20Engg%202008.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "material_engineering",
+    "aliases": [
+      "Material Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Material Engineering",
+        "revision_year": 2007,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2007-2008/Material%20Engg%202008.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_mathematics",
+    "name": "Mathematics",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Mathematics.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "mathematics",
+    "aliases": [
+      "Math",
+      "Mathematics"
+    ],
+    "revision_history": [
+      {
+        "name": "Mathematics",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Mathematics.pdf",
+        "draft": false
+      },
+      {
+        "name": "Math",
+        "revision_year": 2012,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2012-2013/Math%202012-13.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_mbbs",
+    "name": "MBBS (PMDC)",
+    "revision_year": 2010,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2010-2011/MBBS-Draft-2010-11.pdf",
+    "draft": true,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "mbbs",
+    "aliases": [
+      "Bachelor of Medicine & Bachelor of Surgery",
+      "Bachelor of Medicine and Bachelor of Surgery",
+      "MBBS",
+      "MBBS (PMDC)"
+    ],
+    "revision_history": [
+      {
+        "name": "MBBS",
+        "revision_year": 2010,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2010-2011/MBBS-Draft-2010-11.pdf",
+        "draft": true
+      }
+    ]
+  },
+  {
+    "id": "curr_meat_science",
+    "name": "Meat Science",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/MEAT-SCIENCE.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "meat_science",
+    "aliases": [
+      "Meat Science"
+    ],
+    "revision_history": [
+      {
+        "name": "Meat Science",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/MEAT-SCIENCE.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_mechanical_engineering",
+    "name": "Mechanical Engineering",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/MECHANICAL-ENGINEERING.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "mechanical_engineering",
+    "aliases": [
+      "Mechanical Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Mechanical Engineering",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/MECHANICAL-ENGINEERING.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_mechatronics_engineering",
+    "name": "Mechatronics Engineering",
+    "revision_year": 2015,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/MECHATRONICS%20ENGINEERING-Draft.docx",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "mechatronics_engineering",
+    "aliases": [
+      "Mechatronic Engineering",
+      "Mechatronics Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Mechatronics Engineering",
+        "revision_year": 2015,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/MECHATRONICS%20ENGINEERING-Draft.docx",
+        "draft": false
+      },
+      {
+        "name": "Mechatronic Engineering",
+        "revision_year": 2010,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2010-2011/Mechatronics-2010.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_media_communication_studies",
+    "name": "Media & Communication Studies",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Media-Communication-Studies.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "media_communication_studies",
+    "aliases": [
+      "Media & Communication Studies",
+      "Media- Communication Studies"
+    ],
+    "revision_history": [
+      {
+        "name": "Media & Communication Studies",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Media-Communication-Studies.pdf",
+        "draft": false
+      },
+      {
+        "name": "Media- Communication Studies",
+        "revision_year": 2017,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2017-2018/Media-%20Communication%20Studies%20(Final).pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_medical_laboratory_technology",
+    "name": "Medical Laboratory Technology (MLT)",
+    "revision_year": null,
+    "degree_levels": [
+      "BS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "medical_laboratory_technology",
+    "aliases": [
+      "Medical Laboratory Technology",
+      "Medical Laboratory Technology (MLT)",
+      "Medical Technology",
+      "MLT"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:58:38.945Z",
+      "retrieved_on": "2026-12-04T22:58:38.945Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Medical Laboratory Technology (MLT)",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_metallurgy_material_engineering",
+    "name": "Metallurgy & Material Engineering",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/METALLURGY-MATERIALS-ENGINEERING.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "metallurgy_material_engineering",
+    "aliases": [
+      "Metallurgy & Material Engineering",
+      "Metallurgy Materials Engg"
+    ],
+    "revision_history": [
+      {
+        "name": "Metallurgy Materials Engg",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/METALLURGY-MATERIALS-ENGINEERING.pdf",
+        "draft": false
+      },
+      {
+        "name": "Metallurgy & Material Engineering",
+        "revision_year": 2011,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/Metallurgy-AndMaterialEngg-2011-12.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_microbiology",
+    "name": "Microbiology",
+    "revision_year": 2024,
+    "degree_levels": [
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Microbiology.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "microbiology",
+    "aliases": [
+      "Microbiology"
+    ],
+    "revision_history": [
+      {
+        "name": "Microbiology",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Microbiology.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_midwifery",
+    "name": "Midwifery",
+    "revision_year": 2023,
+    "degree_levels": [
+      "BSM"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2023-2024/HEC%20Curriculum%20Midwifery%202024.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "midwifery",
+    "aliases": [
+      "Midwifery"
+    ],
+    "revision_history": [
+      {
+        "name": "Midwifery",
+        "revision_year": 2023,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2023-2024/HEC%20Curriculum%20Midwifery%202024.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_mining_engineering",
+    "name": "Mining Engineering",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/MINING-ENGG.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "mining_engineering",
+    "aliases": [
+      "Mining Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Mining Engineering",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/MINING-ENGG.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_molecular_biology",
+    "name": "Molecular Biology",
+    "revision_year": 2015,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/Molecular%20Biology-Draft.docx",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "molecular_biology",
+    "aliases": [
+      "Molecular Biology"
+    ],
+    "revision_history": [
+      {
+        "name": "Molecular Biology",
+        "revision_year": 2015,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/Molecular%20Biology-Draft.docx",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_ms_program_women_development_and_seerah_studies",
+    "name": "MS Program (Women, Development and Seerah Studies)",
+    "revision_year": 2025,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Curriculum%20-%20MS%20Program%20(Women,%20Development%20and%20Seerah%20Studies).pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "ms_program_women_development_and_seerah_studies",
+    "aliases": [
+      "MS Program (Women, Development and Seerah Studies)"
+    ],
+    "revision_history": [
+      {
+        "name": "MS Program (Women, Development and Seerah Studies)",
+        "revision_year": 2025,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Curriculum%20-%20MS%20Program%20(Women,%20Development%20and%20Seerah%20Studies).pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_ms_program_women_entrepreneurship_and_seerah_studies",
+    "name": "MS Program (Women, Entrepreneurship and Seerah Studies)",
+    "revision_year": 2025,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Curriculum%20-%20MS%20Program%20(Women,%20Entreprenuership%20and%20Seerah%20Studies).pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "ms_program_women_entrepreneurship_and_seerah_studies",
+    "aliases": [
+      "MS Program (Women, Entrepreneurship and Seerah Studies)"
+    ],
+    "revision_history": [
+      {
+        "name": "MS Program (Women, Entrepreneurship and Seerah Studies)",
+        "revision_year": 2025,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Curriculum%20-%20MS%20Program%20(Women,%20Entreprenuership%20and%20Seerah%20Studies).pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_ms_program_women_leadership_and_seerah_studies",
+    "name": "MS Program (Women, Leadership and Seerah Studies)",
+    "revision_year": 2025,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Curriculum%20-%20MS%20Program%20(Women,%20Leadership%20and%20Seerah%20Studies).pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "ms_program_women_leadership_and_seerah_studies",
+    "aliases": [
+      "MS Program (Women, Leadership and Seerah Studies)"
+    ],
+    "revision_history": [
+      {
+        "name": "MS Program (Women, Leadership and Seerah Studies)",
+        "revision_year": 2025,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Curriculum%20-%20MS%20Program%20(Women,%20Leadership%20and%20Seerah%20Studies).pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_nursing",
+    "name": "Nursing",
+    "revision_year": 2023,
+    "degree_levels": [
+      "BSN",
+      "MSN"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2023-2024/HEC%20Curriculum%20BSN-MSN%202024.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "nursing",
+    "aliases": [
+      "Nursing"
+    ],
+    "revision_history": [
+      {
+        "name": "Nursing",
+        "revision_year": 2023,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2023-2024/HEC%20Curriculum%20BSN-MSN%202024.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_pakistan_studies",
+    "name": "Pakistan Studies",
+    "revision_year": 2025,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MPhil",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Pakistan-Studies.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "pakistan_studies",
+    "aliases": [
+      "Pakistan Studies"
+    ],
+    "revision_history": [
+      {
+        "name": "Pakistan Studies",
+        "revision_year": 2025,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2025-2026/Pakistan-Studies.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_peace_and_conflict_studies",
+    "name": "Peace & Conflict Studies",
+    "revision_year": 2015,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/Peace%20and%20Conflict%20Studies%20-2016-final.doc",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "peace_and_conflict_studies",
+    "aliases": [
+      "Peace & Conflict Studies"
+    ],
+    "revision_history": [
+      {
+        "name": "Peace & Conflict Studies",
+        "revision_year": 2015,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/Peace%20and%20Conflict%20Studies%20-2016-final.doc",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_pediatric_nursing",
+    "name": "Pediatric Nursing",
+    "revision_year": 2024,
+    "degree_levels": [
+      "BS",
+      "POST RN"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/PEDIATRIC%20NURSING%20(BS,%20POST%20RN).pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "pediatric_nursing",
+    "aliases": [
+      "Pediatric Nursing"
+    ],
+    "revision_history": [
+      {
+        "name": "Pediatric Nursing",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/PEDIATRIC%20NURSING%20(BS,%20POST%20RN).pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_persian",
+    "name": "Persian",
+    "revision_year": 2011,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/Persian-2011-12.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "persian",
+    "aliases": [
+      "Persian"
+    ],
+    "revision_history": [
+      {
+        "name": "Persian",
+        "revision_year": 2011,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/Persian-2011-12.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_petroleum_engineering",
+    "name": "Petroleum Engineering",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/PETROLEUM-GAS-ENGINEERING.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "petroleum_engineering",
+    "aliases": [
+      "Petroleum & Gas Engg",
+      "Petroleum Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Petroleum & Gas Engg",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/PETROLEUM-GAS-ENGINEERING.pdf",
+        "draft": false
+      },
+      {
+        "name": "Petroleum Engineering",
+        "revision_year": 2011,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/PetroleumEngineering-2011-12.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_physical_education",
+    "name": "Physical Education",
+    "revision_year": 2024,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Physical%20Education.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "physical_education",
+    "aliases": [
+      "Physical Education"
+    ],
+    "revision_history": [
+      {
+        "name": "Physical Education",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Physical%20Education.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_physics",
+    "name": "Physics",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Physics.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "physics",
+    "aliases": [
+      "Physics"
+    ],
+    "revision_history": [
+      {
+        "name": "Physics",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Physics.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_physiology",
+    "name": "Physiology",
+    "revision_year": 2011,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/Physiology-2011-12.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "physiology",
+    "aliases": [
+      "Physiology"
+    ],
+    "revision_history": [
+      {
+        "name": "Physiology",
+        "revision_year": 2011,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/Physiology-2011-12.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_plant_breeding_and_genetics",
+    "name": "Plant Breeding and Genetics",
+    "revision_year": 2013,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Plant%20Breeding.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "plant_breeding_and_genetics",
+    "aliases": [
+      "Plant Breeding and Genetics"
+    ],
+    "revision_history": [
+      {
+        "name": "Plant Breeding and Genetics",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Plant%20Breeding.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_plant_pathology",
+    "name": "Plant Pathology",
+    "revision_year": 2013,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Plant%20Pathology.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "plant_pathology",
+    "aliases": [
+      "Plant Pathology"
+    ],
+    "revision_history": [
+      {
+        "name": "Plant Pathology",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Plant%20Pathology.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_plant_protection",
+    "name": "Plant Protection",
+    "revision_year": 2014,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Final%20Curricula%20Plant%20Protection-web_2.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "plant_protection",
+    "aliases": [
+      "Plant Protection"
+    ],
+    "revision_history": [
+      {
+        "name": "Plant Protection",
+        "revision_year": 2014,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Final%20Curricula%20Plant%20Protection-web_2.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_political_science",
+    "name": "Political Science",
+    "revision_year": 2024,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Political-Science.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "political_science",
+    "aliases": [
+      "Political Science"
+    ],
+    "revision_history": [
+      {
+        "name": "Political Science",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Political-Science.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_psychology",
+    "name": "Psychology",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Psychology.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "psychology",
+    "aliases": [
+      "Applied Psychology",
+      "Clinical Psychology",
+      "Psychology"
+    ],
+    "revision_history": [
+      {
+        "name": "Psychology",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Psychology.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_public_administration",
+    "name": "Public Administration",
+    "revision_year": 2012,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2012-2013/public-administration%202012-13.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "public_administration",
+    "aliases": [
+      "Public Administration"
+    ],
+    "revision_history": [
+      {
+        "name": "Public Administration",
+        "revision_year": 2012,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2012-2013/public-administration%202012-13.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_public_health",
+    "name": "Public Health",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Public-Health.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "public_health",
+    "aliases": [
+      "Public Health"
+    ],
+    "revision_history": [
+      {
+        "name": "Public Health",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Public-Health.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_punjabi",
+    "name": "Punjabi",
+    "revision_year": 2015,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/Punjabi-Draft.inp",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "punjabi",
+    "aliases": [
+      "Punjabi"
+    ],
+    "revision_history": [
+      {
+        "name": "Punjabi",
+        "revision_year": 2015,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/Punjabi-Draft.inp",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_remote_sensing",
+    "name": "Remote Sensing",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/REMOTE-SENSING.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "remote_sensing",
+    "aliases": [
+      "Remote Sensing"
+    ],
+    "revision_history": [
+      {
+        "name": "Remote Sensing",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/REMOTE-SENSING.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_remote_sensing_and_gis",
+    "name": "Remote Sensing and GIS",
+    "revision_year": 2024,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Remote-Sensing-GIS.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "remote_sensing_and_gis",
+    "aliases": [
+      "Remote Sensing and GIS"
+    ],
+    "revision_history": [
+      {
+        "name": "Remote Sensing and GIS",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Remote-Sensing-GIS.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_robotics_and_intelligent_systems",
+    "name": "Robotics & Intelligent Systems",
+    "revision_year": null,
+    "degree_levels": [
+      "BS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "robotics_and_intelligent_systems",
+    "aliases": [
+      "Robotics",
+      "Robotics & AI",
+      "Robotics & Artificial Intelligence",
+      "Robotics & Intelligent System",
+      "Robotics & Intelligent Systems",
+      "Robotics and Intelligent Machines",
+      "Robotics and Intelligent Systems"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:43:49.608Z",
+      "retrieved_on": "2026-12-04T22:43:49.608Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Robotics & Intelligent Systems",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_rural_sociology",
+    "name": "Rural Sociology",
+    "revision_year": 2005,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2005-2006/Rural%20Sociology%202005.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "rural_sociology",
+    "aliases": [
+      "Rural Sociology"
+    ],
+    "revision_history": [
+      {
+        "name": "Rural Sociology",
+        "revision_year": 2005,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2005-2006/Rural%20Sociology%202005.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_social_work",
+    "name": "Social Work",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Social-Work.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "social_work",
+    "aliases": [
+      "Social Work"
+    ],
+    "revision_history": [
+      {
+        "name": "Social Work",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Social-Work.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_sociology",
+    "name": "Sociology",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Sociology.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "sociology",
+    "aliases": [
+      "Sociology"
+    ],
+    "revision_history": [
+      {
+        "name": "Sociology",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Sociology.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_sociology_rural_and_urban",
+    "name": "Sociology Rural and Urban",
+    "revision_year": 2012,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2012-2013/Sociology-booklet-final.docx",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "sociology_rural_and_urban",
+    "aliases": [
+      "Sociology Rural and Urban"
+    ],
+    "revision_history": [
+      {
+        "name": "Sociology Rural and Urban",
+        "revision_year": 2012,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2012-2013/Sociology-booklet-final.docx",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_software_engineering",
+    "name": "Software Engineering",
+    "revision_year": null,
+    "degree_levels": [
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "software_engineering",
+    "aliases": [
+      "BS SE",
+      "BSSE",
+      "Software Eng",
+      "Software Engineering",
+      "Software Engineering & Tech"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:43:49.608Z",
+      "retrieved_on": "2026-12-04T22:43:49.608Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Software Engineering",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_soil_sciences",
+    "name": "Soil Sciences",
+    "revision_year": 2013,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Soil%20Science.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "soil_sciences",
+    "aliases": [
+      "Soil Science",
+      "Soil Sciences"
+    ],
+    "revision_history": [
+      {
+        "name": "Soil Sciences",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Soil%20Science.pdf",
+        "draft": false
+      },
+      {
+        "name": "Soil Science",
+        "revision_year": 2009,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2009-2010/Soil%20Science-2010.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_space_sciences",
+    "name": "Space Sciences",
+    "revision_year": 2011,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/SpaceScience-2011-12.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "space_sciences",
+    "aliases": [
+      "Space Sciences"
+    ],
+    "revision_history": [
+      {
+        "name": "Space Sciences",
+        "revision_year": 2011,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/SpaceScience-2011-12.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_special_education",
+    "name": "Special Education",
+    "revision_year": 2015,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/Special-Education-Draft.doc",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "special_education",
+    "aliases": [
+      "Special Education"
+    ],
+    "revision_history": [
+      {
+        "name": "Special Education",
+        "revision_year": 2015,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2015-2016/Special-Education-Draft.doc",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_statistics",
+    "name": "Statistics",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MPhil"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Statistics.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "statistics",
+    "aliases": [
+      "Statistics"
+    ],
+    "revision_history": [
+      {
+        "name": "Statistics",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Statistics.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_supply_chain_management",
+    "name": "Supply Chain Management",
+    "revision_year": null,
+    "degree_levels": [
+      "BS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "supply_chain_management",
+    "aliases": [
+      "Supply Chain Management"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:58:38.945Z",
+      "retrieved_on": "2026-12-04T22:58:38.945Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Supply Chain Management",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_telecommunication_engineering",
+    "name": "Telecommunication Engineering",
+    "revision_year": 2014,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Draft%20Curriculum%20Telecommunication%20Engineering.docx",
+    "draft": true,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "telecommunication_engineering",
+    "aliases": [
+      "Telecommunication Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Telecommunication Engineering",
+        "revision_year": 2014,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2014-15/Draft%20Curriculum%20Telecommunication%20Engineering.docx",
+        "draft": true
+      }
+    ]
+  },
+  {
+    "id": "curr_telecommunication_systems",
+    "name": "Telecommunication Systems",
+    "revision_year": 2013,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Telecommunication%20systems.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "telecommunication_systems",
+    "aliases": [
+      "Telecommunication System",
+      "Telecommunication Systems"
+    ],
+    "revision_history": [
+      {
+        "name": "Telecommunication System",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/Telecommunication%20systems.pdf",
+        "draft": false
+      },
+      {
+        "name": "Telecommunication Systems",
+        "revision_year": 2008,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2008-2009/telecom.doc",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_textile_design",
+    "name": "Textile Design",
+    "revision_year": null,
+    "degree_levels": [
+      "BS"
+    ],
+    "curriculum_url": null,
+    "draft": false,
+    "canonical_key": "textile_design",
+    "aliases": [
+      "Textile Design"
+    ],
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum & Verified University Offerings",
+      "last_verified": "2026-12-04T22:58:38.945Z",
+      "retrieved_on": "2026-12-04T22:58:38.945Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "Standalone degree discipline aligned from verified Pakistani university program offerings.",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "revision_history": [
+      {
+        "name": "Textile Design",
+        "revision_year": null,
+        "curriculum_url": null,
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_textile_engineering",
+    "name": "Textile Engineering",
+    "revision_year": 2011,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/TextileEngineering-2012.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "textile_engineering",
+    "aliases": [
+      "Textile Engineering"
+    ],
+    "revision_history": [
+      {
+        "name": "Textile Engineering",
+        "revision_year": 2011,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/TextileEngineering-2012.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_tourism_hospitality",
+    "name": "Tourism Hospitality",
+    "revision_year": 2016,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/TOURISM-HOSPITALITY.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "tourism_hospitality",
+    "aliases": [
+      "Tourism Hospitality"
+    ],
+    "revision_history": [
+      {
+        "name": "Tourism Hospitality",
+        "revision_year": 2016,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2016-2017/TOURISM-HOSPITALITY.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_urdu",
+    "name": "Urdu",
+    "revision_year": 2012,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2012-2013/Urdu-web.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "urdu",
+    "aliases": [
+      "Urdu"
+    ],
+    "revision_history": [
+      {
+        "name": "Urdu",
+        "revision_year": 2012,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2012-2013/Urdu-web.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_water_management",
+    "name": "Water Management",
+    "revision_year": 2013,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/water%20management.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "water_management",
+    "aliases": [
+      "Water Management"
+    ],
+    "revision_history": [
+      {
+        "name": "Water Management",
+        "revision_year": 2013,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2013-2014/water%20management.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_women_studies",
+    "name": "Women Studies",
+    "revision_year": 2011,
+    "degree_levels": [],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/WomenStudies-2011-12.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "notes": "HEC lists this discipline without explicit degree levels on the catalog page.",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "women_studies",
+    "aliases": [
+      "Women Studies"
+    ],
+    "revision_history": [
+      {
+        "name": "Women Studies",
+        "revision_year": 2011,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2011-2012/WomenStudies-2011-12.pdf",
+        "draft": false
+      }
+    ]
+  },
+  {
+    "id": "curr_zoology",
+    "name": "Zoology",
+    "revision_year": 2024,
+    "degree_levels": [
+      "AD",
+      "BS",
+      "MS"
+    ],
+    "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Zoology.pdf",
+    "draft": false,
+    "trust": {
+      "source_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_title": "HEC Revised Curriculum",
+      "last_verified": "2026-11-30T16:20:36.876Z",
+      "verified_by": "official-source-pipeline",
+      "status": "VERIFIED",
+      "confidence": "high",
+      "retrieved_on": "2026-11-30T16:20:36.876Z",
+      "snapshot_ref": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+    },
+    "canonical_key": "zoology",
+    "aliases": [
+      "Zoology"
+    ],
+    "revision_history": [
+      {
+        "name": "Zoology",
+        "revision_year": 2024,
+        "curriculum_url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Documents/2024-2025/Zoology.pdf",
+        "draft": false
+      }
+    ]
+  }
+]

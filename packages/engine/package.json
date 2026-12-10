@@ -1,0 +1,32 @@
+{
+  "name": "@raahnuma/engine",
+  "version": "0.0.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --dir src",
+    "test:watch": "vitest --dir src"
+  },
+  "dependencies": {
+    "@raahnuma/schema": "file:../schema"
+  },
+  "devDependencies": {
+    "@raahnuma/tsconfig": "file:../tsconfig",
+    "eslint": "^9.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^4.1.12",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "@raahnuma/content",
+  "version": "0.0.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    },
+    "./answer-key": {
+      "types": "./dist/answer-key.d.ts",
+      "import": "./dist/answer-key.js",
+      "require": "./dist/answer-key.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc && npm run validate",
+    "dev": "tsc --watch",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --dir src",
+    "test:watch": "vitest --dir src",
+    "validate": "tsx scripts/validate-content.ts"
+  },
+  "dependencies": {
+    "@raahnuma/schema": "file:../schema"
+  },
+  "devDependencies": {
+    "@raahnuma/tsconfig": "file:../tsconfig",
+    "eslint": "^9.0.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0",
+    "vitest": "^4.1.12"
+  }
+}

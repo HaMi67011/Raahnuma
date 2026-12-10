@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "canonical_key": "computer_science",
+      "canonical_name": "Computer Science",
+      "aliases": ["Computer Science", "Computing Science"]
+    },
+    {
+      "canonical_key": "software_engineering",
+      "canonical_name": "Software Engineering",
+      "aliases": ["Software Engineering", "Computing Science"]
+    }
+  ]
+}

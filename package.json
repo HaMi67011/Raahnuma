@@ -1,0 +1,41 @@
+{
+  "name": "raahnuma",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "start": "npm run start --workspace=@raahnuma/web",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "npm run build && turbo run test",
+    "validate": "npm run build && npm run validate --workspace=@raahnuma/content && npm run validate --workspace=@raahnuma/pipeline && npm run validate:sources",
+    "ingest:sources": "npm run ingest:sources --workspace=@raahnuma/pipeline",
+    "scrape:universities": "npm run scrape:universities --workspace=@raahnuma/pipeline",
+    "scrape:universities:force": "npm run scrape:universities:force --workspace=@raahnuma/pipeline",
+    "validate:sources": "npm run validate:sources --workspace=@raahnuma/pipeline",
+    "db:sync": "npm run db:sync --workspace=@raahnuma/pipeline",
+    "test:watch": "turbo run test:watch",
+    "test:e2e": "npm run test:e2e --workspace=@raahnuma/web",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "db:push": "cd packages/schema && npm run db:push",
+    "db:studio": "cd packages/schema && npm run db:studio"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
+    "@types/node": "^22.0.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.29",
+    "prettier": "^3.3.0",
+    "turbo": "^2.11.13",
+    "typescript": "^5.5.0"
+  },
+  "packageManager": "npm@11.12.1",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

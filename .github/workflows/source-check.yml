@@ -1,0 +1,131 @@
+name: Annual University & HEC Source Sync
+
+on:
+  schedule:
+    # Once a year on July 1st at 02:00 Asia/Karachi (21:00 UTC June 30 / July 1).
+    - cron: '0 21 1 7 *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Force refresh all university records even if updated within the last 365 days'
+        required: false
+        default: 'false'
+        type: boolean
+  pull_request:
+    paths:
+      - 'data/**'
+      - 'packages/content/**'
+      - 'packages/schema/**'
+      - 'packages/pipeline/**'
+      - 'apps/web/src/lib/admissions.ts'
+      - '.github/workflows/source-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'packages/content/**'
+      - 'packages/schema/**'
+      - 'packages/pipeline/**'
+      - 'apps/web/src/lib/admissions.ts'
+      - '.github/workflows/source-check.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: admissions-source-sync-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: Validate Bundled Admissions Data
+    if: github.event_name == 'pull_request' || github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build content, schema, and pipeline
+        run: |
+          npm run build --workspace=@raahnuma/content
+          npm run build --workspace=@raahnuma/schema
+          npm run build --workspace=@raahnuma/pipeline
+
+      - name: Validate content and admissions data
+        run: |
+          npm run validate --workspace=@raahnuma/content
+          npm run validate --workspace=@raahnuma/pipeline
+          npm run validate:sources
+
+      - name: Run pipeline regression tests
+        run: npm run test --workspace=@raahnuma/pipeline
+
+  ingest:
+    name: Ingest and Publish Official Admissions Data
+    if: >-
+      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+      && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build content, schema, and pipeline
+        run: |
+          npm run build --workspace=@raahnuma/content
+          npm run build --workspace=@raahnuma/schema
+          npm run build --workspace=@raahnuma/pipeline
+
+      - name: Ingest official HEC and registry sources
+        run: npm run ingest:sources
+
+      - name: Run annual university & HEC website scraper
+        run: |
+          if [ "${{ inputs.force }}" = "true" ]; then
+            npm run scrape:universities:force
+          else
+            npm run scrape:universities
+          fi
+
+      - name: Validate generated admissions data
+        run: |
+          npm run validate --workspace=@raahnuma/content
+          npm run validate --workspace=@raahnuma/pipeline
+          npm run validate:sources
+
+      - name: Run pipeline regression tests
+        run: npm run test --workspace=@raahnuma/pipeline
+
+      - name: Commit changed generated data
+        run: |
+          if [ -z "$(git status --porcelain -- data/generated data/source-registry.json data/university-website-records.json)" ]; then
+            echo "No admissions data changes to publish."
+            exit 0
+          fi
+          git add data/generated data/source-registry.json data/university-website-records.json
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "chore: annual refresh of official university & HEC data"
+          git push

@@ -1,0 +1,682 @@
+[
+  {
+    "id": "bba",
+    "name": "Bachelor of Business Administration",
+    "abbrev": "BBA",
+    "level": "bachelor_4y",
+    "domain_ids": [
+      "business"
+    ],
+    "duration_years": 4,
+    "credit_hours_range": {
+      "min": 124,
+      "max": 136
+    },
+    "licensure_required": null,
+    "accreditation_council": null,
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_engineering",
+        "pre_medical",
+        "ics",
+        "commerce",
+        "general_science"
+      ],
+      "subject_notes": "Open to all intermediate backgrounds with minimum marks."
+    },
+    "related_career_ids": [],
+    "skills": [
+      "Management",
+      "Marketing",
+      "Financial Analysis",
+      "Communication",
+      "Leadership"
+    ],
+    "tier": "B",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "bds",
+    "name": "Bachelor of Dental Surgery",
+    "abbrev": "BDS",
+    "level": "bachelor_4y",
+    "domain_ids": [
+      "medical"
+    ],
+    "duration_years": 4,
+    "credit_hours_range": {
+      "min": 150,
+      "max": 160
+    },
+    "licensure_required": true,
+    "accreditation_council": "pmdc",
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_medical"
+      ],
+      "subject_notes": "FSc Pre-Medical and MDCAT entry test required."
+    },
+    "related_career_ids": [],
+    "skills": [
+      "Dentistry",
+      "Oral Surgery",
+      "Orthodontics",
+      "Periodontology"
+    ],
+    "tier": "A",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "llb",
+    "name": "Bachelor of Laws",
+    "abbrev": "LLB",
+    "level": "bachelor_5y",
+    "domain_ids": [
+      "law"
+    ],
+    "duration_years": 5,
+    "credit_hours_range": {
+      "min": 160,
+      "max": 170
+    },
+    "licensure_required": true,
+    "accreditation_council": "pbc",
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_engineering",
+        "pre_medical",
+        "ics",
+        "commerce",
+        "general_science",
+        "humanities"
+      ],
+      "subject_notes": "HEC Law Admission Test (LAT) required."
+    },
+    "related_career_ids": [],
+    "skills": [
+      "Constitutional Law",
+      "Legal Drafting",
+      "Case Analysis",
+      "Litigation",
+      "Jurisprudence"
+    ],
+    "tier": "A",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "mbbs",
+    "name": "Bachelor of Medicine and Bachelor of Surgery",
+    "abbrev": "MBBS",
+    "level": "bachelor_5y",
+    "domain_ids": [
+      "medical"
+    ],
+    "duration_years": 5,
+    "credit_hours_range": {
+      "min": 200,
+      "max": 220
+    },
+    "licensure_required": true,
+    "accreditation_council": "pmdc",
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_medical"
+      ],
+      "subject_notes": "FSc Pre-Medical and MDCAT entry test required."
+    },
+    "related_career_ids": [],
+    "skills": [
+      "Clinical Diagnosis",
+      "Patient Care",
+      "Pathology",
+      "Surgery",
+      "Medical Ethics"
+    ],
+    "tier": "A",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "bs_accounting_finance",
+    "name": "BS Accounting and Finance",
+    "abbrev": "BS A&F",
+    "level": "bachelor_4y",
+    "domain_ids": [
+      "business"
+    ],
+    "duration_years": 4,
+    "credit_hours_range": {
+      "min": 124,
+      "max": 136
+    },
+    "licensure_required": null,
+    "accreditation_council": null,
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_engineering",
+        "ics",
+        "commerce",
+        "general_science"
+      ],
+      "subject_notes": "Mathematics or commerce background preferred."
+    },
+    "related_career_ids": [],
+    "skills": [
+      "Financial Reporting",
+      "Auditing",
+      "Taxation",
+      "Corporate Finance",
+      "Excel"
+    ],
+    "tier": "B",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "bs_artificial_intelligence",
+    "name": "BS Artificial Intelligence",
+    "abbrev": "BS AI",
+    "level": "bachelor_4y",
+    "domain_ids": [
+      "computing"
+    ],
+    "duration_years": 4,
+    "credit_hours_range": {
+      "min": 130,
+      "max": 136
+    },
+    "licensure_required": null,
+    "accreditation_council": null,
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_engineering",
+        "ics"
+      ],
+      "subject_notes": "Mathematics is required."
+    },
+    "related_career_ids": [
+      "data_scientist",
+      "software_engineer"
+    ],
+    "skills": [
+      "Machine Learning",
+      "Deep Learning",
+      "Python",
+      "Algorithms"
+    ],
+    "tier": "B",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "bs_civil_engineering",
+    "name": "BS Civil Engineering",
+    "abbrev": "BS CE",
+    "level": "bachelor_4y",
+    "domain_ids": [
+      "engineering"
+    ],
+    "duration_years": 4,
+    "credit_hours_range": {
+      "min": 130,
+      "max": 140
+    },
+    "licensure_required": true,
+    "accreditation_council": "pec",
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_engineering"
+      ],
+      "subject_notes": "FSc Pre-Engineering required."
+    },
+    "related_career_ids": [],
+    "skills": [
+      "Structural Analysis",
+      "Surveying",
+      "Geotechnical Engineering",
+      "Concrete Technology"
+    ],
+    "tier": "A",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "bs_computer_science",
+    "name": "BS Computer Science",
+    "abbrev": "BS CS",
+    "level": "bachelor_4y",
+    "domain_ids": [
+      "computing"
+    ],
+    "duration_years": 4,
+    "credit_hours_range": {
+      "min": 120,
+      "max": 130
+    },
+    "licensure_required": null,
+    "accreditation_council": null,
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_engineering",
+        "ics"
+      ],
+      "subject_notes": "Mathematics is normally required."
+    },
+    "related_career_ids": [
+      "software_engineer",
+      "data_scientist",
+      "cybersecurity_analyst"
+    ],
+    "skills": [
+      "Programming",
+      "Algorithms",
+      "Problem solving",
+      "Mathematics"
+    ],
+    "tier": "A",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "bs_cybersecurity",
+    "name": "BS Cybersecurity",
+    "abbrev": "BS Cyber",
+    "level": "bachelor_4y",
+    "domain_ids": [
+      "computing"
+    ],
+    "duration_years": 4,
+    "credit_hours_range": {
+      "min": 120,
+      "max": 130
+    },
+    "licensure_required": null,
+    "accreditation_council": null,
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_engineering",
+        "ics"
+      ],
+      "subject_notes": "Requirements vary by university."
+    },
+    "related_career_ids": [
+      "cybersecurity_analyst"
+    ],
+    "skills": [
+      "Networking",
+      "Security",
+      "Attention to detail",
+      "Ethics"
+    ],
+    "tier": "B",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "bs_data_science",
+    "name": "BS Data Science",
+    "abbrev": "BS DS",
+    "level": "bachelor_4y",
+    "domain_ids": [
+      "computing"
+    ],
+    "duration_years": 4,
+    "credit_hours_range": {
+      "min": 120,
+      "max": 130
+    },
+    "licensure_required": null,
+    "accreditation_council": null,
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_engineering",
+        "ics"
+      ],
+      "subject_notes": "Mathematics and statistics are normally required."
+    },
+    "related_career_ids": [
+      "data_scientist"
+    ],
+    "skills": [
+      "Statistics",
+      "Python",
+      "Machine learning",
+      "Communication"
+    ],
+    "tier": "B",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "bs_electrical_engineering",
+    "name": "BS Electrical Engineering",
+    "abbrev": "BS EE",
+    "level": "bachelor_4y",
+    "domain_ids": [
+      "engineering"
+    ],
+    "duration_years": 4,
+    "credit_hours_range": {
+      "min": 130,
+      "max": 140
+    },
+    "licensure_required": true,
+    "accreditation_council": "pec",
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_engineering"
+      ],
+      "subject_notes": "FSc Pre-Engineering with Physics and Mathematics required."
+    },
+    "related_career_ids": [],
+    "skills": [
+      "Circuit Design",
+      "Power Systems",
+      "Signals",
+      "Control Systems",
+      "Embedded Systems"
+    ],
+    "tier": "A",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "bs_information_technology",
+    "name": "BS Information Technology",
+    "abbrev": "BS IT",
+    "level": "bachelor_4y",
+    "domain_ids": [
+      "computing"
+    ],
+    "duration_years": 4,
+    "credit_hours_range": {
+      "min": 130,
+      "max": 136
+    },
+    "licensure_required": null,
+    "accreditation_council": null,
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_engineering",
+        "ics"
+      ],
+      "subject_notes": "Mathematics or computing background accepted."
+    },
+    "related_career_ids": [
+      "software_engineer",
+      "cybersecurity_analyst"
+    ],
+    "skills": [
+      "System Administration",
+      "Networking",
+      "Database",
+      "Web Development"
+    ],
+    "tier": "B",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "bs_mechanical_engineering",
+    "name": "BS Mechanical Engineering",
+    "abbrev": "BS ME",
+    "level": "bachelor_4y",
+    "domain_ids": [
+      "engineering"
+    ],
+    "duration_years": 4,
+    "credit_hours_range": {
+      "min": 130,
+      "max": 140
+    },
+    "licensure_required": true,
+    "accreditation_council": "pec",
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_engineering"
+      ],
+      "subject_notes": "FSc Pre-Engineering with Physics, Chemistry and Mathematics required."
+    },
+    "related_career_ids": [],
+    "skills": [
+      "Thermodynamics",
+      "Fluid Mechanics",
+      "CAD/CAM",
+      "Manufacturing",
+      "Machine Design"
+    ],
+    "tier": "A",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "bs_software_engineering",
+    "name": "BS Software Engineering",
+    "abbrev": "BS SE",
+    "level": "bachelor_4y",
+    "domain_ids": [
+      "computing"
+    ],
+    "duration_years": 4,
+    "credit_hours_range": {
+      "min": 120,
+      "max": 130
+    },
+    "licensure_required": null,
+    "accreditation_council": null,
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_engineering",
+        "ics"
+      ],
+      "subject_notes": "Mathematics is normally required."
+    },
+    "related_career_ids": [
+      "software_engineer"
+    ],
+    "skills": [
+      "Software design",
+      "Testing",
+      "Teamwork",
+      "Programming"
+    ],
+    "tier": "A",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "pharm_d",
+    "name": "Doctor of Pharmacy",
+    "abbrev": "Pharm.D",
+    "level": "bachelor_5y",
+    "domain_ids": [
+      "medical"
+    ],
+    "duration_years": 5,
+    "credit_hours_range": {
+      "min": 198,
+      "max": 200
+    },
+    "licensure_required": true,
+    "accreditation_council": "pcp",
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_medical"
+      ],
+      "subject_notes": "FSc Pre-Medical with minimum 60% marks."
+    },
+    "related_career_ids": [],
+    "skills": [
+      "Pharmacology",
+      "Medicinal Chemistry",
+      "Clinical Pharmacy",
+      "Dosage Form Design"
+    ],
+    "tier": "A",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  },
+  {
+    "id": "doctor_of_physical_therapy",
+    "name": "Doctor of Physical Therapy",
+    "abbrev": "DPT",
+    "level": "bachelor_5y",
+    "domain_ids": [
+      "medical"
+    ],
+    "duration_years": 5,
+    "credit_hours_range": {
+      "min": 175,
+      "max": 180
+    },
+    "licensure_required": null,
+    "accreditation_council": null,
+    "curriculum_url": null,
+    "typical_entry": {
+      "accepted_fsc_groups": [
+        "pre_medical"
+      ],
+      "subject_notes": "FSc Pre-Medical with minimum 60% marks."
+    },
+    "related_career_ids": [],
+    "skills": [
+      "Anatomy",
+      "Kinesiology",
+      "Physical Rehabilitation",
+      "Patient Assessment"
+    ],
+    "tier": "B",
+    "trust": {
+      "source_url": null,
+      "source_title": null,
+      "last_verified": null,
+      "verified_by": null,
+      "status": "UNVERIFIED",
+      "confidence": null,
+      "notes": "Bundled sample content. Confirm on official sources before relying on it."
+    }
+  }
+]

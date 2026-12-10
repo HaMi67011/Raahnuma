@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "canonical_key": "arabic",
+      "canonical_name": "Arabic",
+      "aliases": ["Arabic", "Arabic Language"]
+    },
+    {
+      "canonical_key": "agricultural_chemistry",
+      "canonical_name": "Agricultural Chemistry",
+      "aliases": ["Agricultural Chemistry", "Agriculture Chemistry"]
+    },
+    {
+      "canonical_key": "agricultural_economics",
+      "canonical_name": "Agricultural Economics",
+      "aliases": ["Agricultural Economics", "Agriculture Economics"]
+    },
+    {
+      "canonical_key": "agricultural_extension",
+      "canonical_name": "Agricultural Extension Education",
+      "aliases": ["Agricultural Extension Education", "Agriculture Extension"]
+    },
+    {
+      "canonical_key": "biomedical_engineering",
+      "canonical_name": "Biomedical Engineering",
+      "aliases": ["Bio-Medical Engineering", "Biomedical Engineering"]
+    },
+    {
+      "canonical_key": "dvm",
+      "canonical_name": "DVM",
+      "aliases": ["DVM", "DVM Curriculum"]
+    },
+    {
+      "canonical_key": "electronic_engineering",
+      "canonical_name": "Electronic Engineering",
+      "aliases": ["Electronic Engineering", "Electronics"]
+    },
+    {
+      "canonical_key": "energy_systems_engineering",
+      "canonical_name": "Energy Systems Engineering",
+      "aliases": ["Energy System Engineering", "Energy Systems Engineering"]
+    },
+    {
+      "canonical_key": "food_science_technology",
+      "canonical_name": "Food Science & Technology",
+      "aliases": ["Food Science", "Food Science & Technology"]
+    },
+    {
+      "canonical_key": "international_relations",
+      "canonical_name": "International Relations",
+      "aliases": ["International Relation", "International Relations"]
+    },
+    {
+      "canonical_key": "law",
+      "canonical_name": "Law (LLB)",
+      "aliases": ["L.L.B", "Law", "Curriculum of LLB"]
+    },
+    {
+      "canonical_key": "library_information_science",
+      "canonical_name": "Library and Information Science",
+      "aliases": ["Library Science", "Library and Information Science"]
+    },
+    {
+      "canonical_key": "marine_sciences",
+      "canonical_name": "Marine Sciences",
+      "aliases": ["Marine Science", "Marine Sciences"]
+    },
+    {
+      "canonical_key": "mathematics",
+      "canonical_name": "Mathematics",
+      "aliases": ["Math", "Mathematics"]
+    },
+    {
+      "canonical_key": "media_communication_studies",
+      "canonical_name": "Media & Communication Studies",
+      "aliases": ["Media & Communication Studies", "Media- Communication Studies"]
+    },
+    {
+      "canonical_key": "metallurgy_material_engineering",
+      "canonical_name": "Metallurgy & Material Engineering",
+      "aliases": ["Metallurgy & Material Engineering", "Metallurgy Materials Engg"]
+    },
+    {
+      "canonical_key": "petroleum_engineering",
+      "canonical_name": "Petroleum Engineering",
+      "aliases": ["Petroleum & Gas Engg", "Petroleum Engineering"]
+    },
+    {
+      "canonical_key": "soil_sciences",
+      "canonical_name": "Soil Sciences",
+      "aliases": ["Soil Science", "Soil Sciences"]
+    },
+    {
+      "canonical_key": "telecommunication_systems",
+      "canonical_name": "Telecommunication Systems",
+      "aliases": ["Telecommunication System", "Telecommunication Systems"]
+    },
+    {
+      "canonical_key": "software_engineering",
+      "canonical_name": "Software Engineering",
+      "aliases": ["Software Engineering", "BSSE", "BS SE", "Software Eng", "Software Engineering & Tech"]
+    },
+    {
+      "canonical_key": "artificial_intelligence",
+      "canonical_name": "Artificial Intelligence",
+      "aliases": ["Artificial Intelligence", "BSAI", "BS AI", "BS (AI)"]
+    },
+    {
+      "canonical_key": "data_science",
+      "canonical_name": "Data Science",
+      "aliases": ["Data Science", "Data Sciences", "BSDS", "BS DS"]
+    },
+    {
+      "canonical_key": "information_technology",
+      "canonical_name": "Information Technology",
+      "aliases": ["Information Technology", "BSIT", "BS IT", "BS (IT)"]
+    },
+    {
+      "canonical_key": "internet_of_things",
+      "canonical_name": "Internet of Things (IoT)",
+      "aliases": ["Internet of Things (IoT)", "Internet of Things", "IoT"]
+    },
+    {
+      "canonical_key": "robotics_and_intelligent_systems",
+      "canonical_name": "Robotics & Intelligent Systems",
+      "aliases": [
+        "Robotics & Intelligent Systems",
+        "Robotics and Intelligent Systems",
+        "Robotics & Intelligent System",
+        "Robotics & AI",
+        "Robotics & Artificial Intelligence",
+        "Robotics and Intelligent Machines",
+        "Robotics"
+      ]
+    },
+    {
+      "canonical_key": "mechatronics_engineering",
+      "canonical_name": "Mechatronics Engineering",
+      "aliases": ["Mechatronics Engineering", "Mechatronic Engineering"]
+    },
+    {
+      "canonical_key": "accounting_and_finance",
+      "canonical_name": "Accounting & Finance",
+      "aliases": ["Accounting & Finance", "Accounting and Finance", "BSAF", "BS A&F"]
+    },
+    {
+      "canonical_key": "business_administration",
+      "canonical_name": "Business Administration",
+      "aliases": ["Business Administration", "BBA", "Bachelor of Business Administration (BBA)", "MBA"]
+    },
+    {
+      "canonical_key": "business_analytics",
+      "canonical_name": "Business Analytics",
+      "aliases": ["Business Analytics"]
+    },
+    {
+      "canonical_key": "fintech",
+      "canonical_name": "Financial Technology (FinTech)",
+      "aliases": ["Financial Technology (FinTech)", "FinTech", "Financial Technology"]
+    },
+    {
+      "canonical_key": "chartered_accountancy",
+      "canonical_name": "Chartered Accountancy (CA - ICAP)",
+      "aliases": ["Chartered Accountancy (CA - ICAP)", "Chartered Accountancy", "CA", "CA Pakistan", "ICAP"]
+    },
+    {
+      "canonical_key": "acca",
+      "canonical_name": "ACCA (Chartered Certified Accountant)",
+      "aliases": ["ACCA (Chartered Certified Accountant)", "ACCA", "Association of Chartered Certified Accountants"]
+    },
+    {
+      "canonical_key": "mbbs",
+      "canonical_name": "MBBS (PMDC)",
+      "aliases": ["MBBS (PMDC)", "MBBS", "Bachelor of Medicine and Bachelor of Surgery", "Bachelor of Medicine & Bachelor of Surgery"]
+    },
+    {
+      "canonical_key": "bds",
+      "canonical_name": "BDS (PMDC)",
+      "aliases": ["BDS (PMDC)", "BDS", "Bachelor of Dental Surgery"]
+    },
+    {
+      "canonical_key": "doctor_of_pharmacy",
+      "canonical_name": "Doctor of Pharmacy (Pharm-D)",
+      "aliases": ["Doctor of Pharmacy (Pharm-D)", "Doctor of Pharmacy", "Pharm-D", "Pharm.D", "PharmD", "Pharmacy"]
+    },
+    {
+      "canonical_key": "doctor_of_physical_therapy",
+      "canonical_name": "Doctor of Physical Therapy (DPT)",
+      "aliases": ["Doctor of Physical Therapy (DPT)", "Doctor of Physical Therapy", "DPT", "Physical Therapy", "Doctor of Physiotherapy"]
+    },
+    {
+      "canonical_key": "english",
+      "canonical_name": "English",
+      "aliases": ["English", "English Literature", "English Language and Literature", "English Linguistics"]
+    },
+    {
+      "canonical_key": "psychology",
+      "canonical_name": "Psychology",
+      "aliases": ["Psychology", "Clinical Psychology", "Applied Psychology"]
+    },
+    {
+      "canonical_key": "management_sciences",
+      "canonical_name": "Management Sciences",
+      "aliases": ["Management Sciences", "Management Science"]
+    },
+    {
+      "canonical_key": "supply_chain_management",
+      "canonical_name": "Supply Chain Management",
+      "aliases": ["Supply Chain Management"]
+    },
+    {
+      "canonical_key": "digital_marketing",
+      "canonical_name": "Digital Marketing",
+      "aliases": ["Digital Marketing"]
+    },
+    {
+      "canonical_key": "islamic_banking_and_finance",
+      "canonical_name": "Islamic Banking & Finance",
+      "aliases": ["Islamic Banking & Finance", "Islamic Banking and Finance"]
+    },
+    {
+      "canonical_key": "business_and_information_technology",
+      "canonical_name": "Business & Information Technology (BBIT)",
+      "aliases": ["Business & Information Technology (BBIT)", "Business & Information Technology", "Business and Information Technology", "BBIT"]
+    },
+    {
+      "canonical_key": "medical_laboratory_technology",
+      "canonical_name": "Medical Laboratory Technology (MLT)",
+      "aliases": ["Medical Laboratory Technology (MLT)", "Medical Laboratory Technology", "Medical Technology", "MLT"]
+    },
+    {
+      "canonical_key": "dental_technology",
+      "canonical_name": "Dental Technology",
+      "aliases": ["Dental Technology", "Dental Hygiene"]
+    },
+    {
+      "canonical_key": "anesthesia_technology",
+      "canonical_name": "Anesthesia Technology",
+      "aliases": ["Anesthesia Technology", "Anaesthesia Technology"]
+    },
+    {
+      "canonical_key": "interior_design",
+      "canonical_name": "Interior Design",
+      "aliases": ["Interior Design"]
+    },
+    {
+      "canonical_key": "textile_design",
+      "canonical_name": "Textile Design",
+      "aliases": ["Textile Design"]
+    }
+  ]
+}

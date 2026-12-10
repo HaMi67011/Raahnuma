@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Raahnuma Verify a Career</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a:hover,button:hover{filter:brightness(0.97)}
+a:focus-visible,button:focus-visible{outline:3px solid #1F5FAD;outline-offset:2px}
+</style>
+</helmet>
+<div style="width:100%;min-height:1300px;background:#F7F8F4;color:#10231C;font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.5">
+
+  <header style="background:#ffffff;border-bottom:1px solid #DDE3DC">
+    <div style="max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+      <a href="Main.dc.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#10231C;font-weight:800;font-size:21px">
+        <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0A6B4B"/><circle cx="16" cy="16" r="8.5" fill="none" stroke="#ffffff" stroke-width="2"/><path d="M19.5 12.5 17.2 17.2 12.5 19.5 14.8 14.8Z" fill="#F2B632"/></svg>
+        Raahnuma
+      </a>
+      <nav aria-label="Main" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;font-weight:600;font-size:15px">
+        <a href="Assessment.dc.html" style="color:#4A5F57;text-decoration:none">Full assessment</a>
+        <a href="Compare.dc.html" style="color:#4A5F57;text-decoration:none">Compare degrees</a>
+        <a href="Roadmap.dc.html" style="background:#0A6B4B;color:#ffffff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:999px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">Plan my path</a>
+      </nav>
+    </div>
+  </header>
+
+  <main style="max-width:1160px;margin:0 auto;padding:36px 24px 64px">
+    <p style="margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#0A6B4B">Verify mode</p>
+    <h1 style="margin:0 0 8px;font-size:clamp(28px,4vw,40px);font-weight:800;letter-spacing:-0.01em">Is this career right for you?</h1>
+    <p style="margin:0 0 24px;font-size:16px;color:#4A5F57;max-width:740px">Pick a career you're thinking about and answer six honest statements. Your fit updates as you go, with reasons. This is a quick check; the full assessment adds puzzles and a try-out task.</p>
+
+    <div style="background:#ffffff;border:1px solid #DDE3DC;border-radius:18px;padding:18px 20px;margin-bottom:24px">
+      <p style="margin:0 0 10px;font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#4A5F57">1 · Which career do you want to test?</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px">
+        <sc-for list="{{ careers }}" as="c" hint-placeholder-count="4">
+          <button onClick="{{ c.pick }}" aria-pressed="{{ c.pressed }}" style="{{ c.style }}">{{ c.label }}</button>
+        </sc-for>
+      </div>
+      <p style="margin:0;font-size:15px;color:#4A5F57">{{ blurb }}</p>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+
+      <section style="flex:2 1 520px;min-width:0;display:flex;flex-direction:column;gap:14px">
+        <p style="margin:0;font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#4A5F57">2 · How true is each statement for you?</p>
+        <sc-for list="{{ traits }}" as="t" hint-placeholder-count="6">
+          <div style="background:#ffffff;border:1px solid #DDE3DC;border-radius:18px;padding:20px 22px">
+            <p style="margin:0 0 4px;font-size:12px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#0A6B4B">{{ t.dim }}</p>
+            <p style="margin:0 0 14px;font-size:18px;font-weight:700">{{ t.number }}. {{ t.text }}</p>
+            <div style="display:flex;flex-wrap:wrap;gap:8px">
+              <sc-for list="{{ t.options }}" as="o" hint-placeholder-count="4">
+                <button onClick="{{ o.pick }}" aria-pressed="{{ o.pressed }}" style="{{ o.style }}">{{ o.label }}</button>
+              </sc-for>
+            </div>
+          </div>
+        </sc-for>
+      </section>
+
+      <aside style="flex:1 1 340px;min-width:0;position:sticky;top:16px;background:#ffffff;border:2px solid #0A6B4B;border-radius:22px;padding:26px;box-shadow:0 12px 30px rgba(10,107,75,0.12)">
+        <p style="margin:0 0 4px;font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#0A6B4B">Your fit for</p>
+        <h2 style="margin:0 0 14px;font-size:24px;font-weight:800">{{ title }}</h2>
+
+        <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:10px">
+          <span style="font-size:52px;font-weight:800;line-height:1;letter-spacing:-0.02em">{{ overall }}</span>
+          <span style="{{ badgeStyle }}">{{ label }}</span>
+        </div>
+        <div style="height:12px;background:#E3E8E1;border-radius:999px;overflow:hidden;margin-bottom:6px"><div style="{{ barStyle }}"></div></div>
+        <p style="margin:0 0 18px;font-size:14px;color:#4A5F57">{{ progressNote }}</p>
+
+        <h3 style="margin:0 0 10px;font-size:14px;font-weight:800;letter-spacing:0.04em;text-transform:uppercase;color:#4A5F57">By area</h3>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:18px">
+          <sc-for list="{{ dims }}" as="d" hint-placeholder-count="3">
+            <div style="display:flex;align-items:center;gap:10px">
+              <span style="flex:0 0 92px;font-size:14px;font-weight:600">{{ d.name }}</span>
+              <span style="flex:1 1 auto;height:10px;background:#E3E8E1;border-radius:999px;overflow:hidden"><span style="{{ d.barStyle }}"></span></span>
+              <span style="flex:0 0 44px;text-align:right;font-size:14px;font-weight:800">{{ d.value }}</span>
+            </div>
+          </sc-for>
+        </div>
+
+        <div style="background:#E3F2EA;border-radius:14px;padding:14px 16px;margin-bottom:12px">
+          <h3 style="margin:0 0 6px;font-size:15px;font-weight:800;color:#07503A">What fits</h3>
+          <ul style="margin:0;padding-left:20px;font-size:14px;display:flex;flex-direction:column;gap:4px">
+            <sc-for list="{{ strengths }}" as="s" hint-placeholder-count="2"><li>{{ s }}</li></sc-for>
+          </ul>
+        </div>
+        <div style="background:#FBEDE8;border-radius:14px;padding:14px 16px;margin-bottom:16px">
+          <h3 style="margin:0 0 6px;font-size:15px;font-weight:800;color:#8A2E16">What doesn't yet</h3>
+          <ul style="margin:0;padding-left:20px;font-size:14px;display:flex;flex-direction:column;gap:4px">
+            <sc-for list="{{ gaps }}" as="g" hint-placeholder-count="2"><li>{{ g }}</li></sc-for>
+          </ul>
+        </div>
+
+        <p style="margin:0 0 16px;font-size:15px;font-weight:600">{{ verdict }}</p>
+
+        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:16px">
+          <a href="Assessment.dc.html" style="background:#0A6B4B;color:#ffffff;text-decoration:none;font-weight:700;font-size:16px;padding:13px 20px;border-radius:12px;text-align:center;min-height:44px;box-sizing:border-box">Take the full assessment</a>
+          <a href="Roadmap.dc.html" style="background:#ffffff;color:#10231C;text-decoration:none;font-weight:700;font-size:16px;padding:11px 20px;border-radius:12px;border:2px solid #DDE3DC;text-align:center;min-height:44px;box-sizing:border-box">See the path to this career</a>
+        </div>
+
+        <p style="margin:0 0 8px;font-size:13px;font-weight:700;color:#4A5F57">Test another career</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <sc-for list="{{ others }}" as="c" hint-placeholder-count="3">
+            <button onClick="{{ c.pick }}" style="font:inherit;font-weight:700;font-size:14px;background:#ffffff;color:#10231C;border:2px solid #DDE3DC;border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer">{{ c.label }}</button>
+          </sc-for>
+        </div>
+      </aside>
+    </div>
+
+    <p style="margin:28px 0 0;padding:16px 20px;background:#ffffff;border:1px solid #DDE3DC;border-radius:14px;font-size:14px;color:#4A5F57">This quick check uses what you tell us about yourself, so it can't measure ability. Treat it as a starting point, and confirm with the full assessment, people working in the field, and a real try-out.</p>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1300}}'>
+class Component extends DCLogic {
+  state = { career: "se", answers: {} };
+
+  renderVals() {
+    const careers = [
+      {
+        id: "se", title: "Software engineer",
+        blurb: "Builds and maintains software. Long focus, logic and steady learning matter most.",
+        traits: [
+          { t: "I enjoy solving logic puzzles", d: "Interest", good: "Enjoys logic puzzles", gap: "Logic puzzles don't excite you yet" },
+          { t: "I like building things and seeing them work", d: "Interest", good: "Likes building things", gap: "Building things isn't a big draw yet" },
+          { t: "I can stay focused on one hard problem for hours", d: "Work style", good: "Can focus for long stretches", gap: "Long focus is hard right now" },
+          { t: "I'm comfortable with maths like algebra and logic", d: "Skills", good: "Comfortable with maths", gap: "Maths confidence needs building" },
+          { t: "I keep trying when my first attempt fails", d: "Mindset", good: "Keeps trying after failures", gap: "Tends to stop when stuck" },
+          { t: "I enjoy learning new tools and ideas often", d: "Mindset", good: "Enjoys constant learning", gap: "Constant learning feels tiring" }
+        ]
+      },
+      {
+        id: "ds", title: "Data scientist",
+        blurb: "Finds patterns in data and builds models. Curiosity, statistics and comfort with messy questions matter most.",
+        traits: [
+          { t: "I like finding patterns in numbers or data", d: "Interest", good: "Likes finding patterns in data", gap: "Data patterns don't interest you yet" },
+          { t: "I'm curious about why something happens, not just what", d: "Mindset", good: "Curious about causes", gap: "Less drawn to asking why" },
+          { t: "I'm comfortable with statistics, or willing to learn it", d: "Skills", good: "Open to statistics", gap: "Statistics feels like a big hurdle" },
+          { t: "I have patience for messy, incomplete information", d: "Work style", good: "Patient with messy data", gap: "Messy information frustrates you" },
+          { t: "I can explain findings clearly to other people", d: "Skills", good: "Explains ideas clearly", gap: "Explaining findings needs practice" },
+          { t: "I enjoy open-ended questions with no single answer", d: "Work style", good: "Comfortable with open-ended work", gap: "Prefers questions with one clear answer" }
+        ]
+      },
+      {
+        id: "cy", title: "Cybersecurity analyst",
+        blurb: "Protects systems and finds weak points. Attention to detail, calm under pressure and ethics matter most.",
+        traits: [
+          { t: "I'm curious how systems break or can be tricked", d: "Interest", good: "Curious how systems break", gap: "Little curiosity about how systems fail" },
+          { t: "I notice small details that others miss", d: "Skills", good: "Strong eye for detail", gap: "Details often slip past you" },
+          { t: "I stay calm when something urgent goes wrong", d: "Work style", good: "Calm under pressure", gap: "Urgent problems stress you a lot" },
+          { t: "I'm interested in how networks and computers work", d: "Interest", good: "Interested in how computers work", gap: "Little interest in networks yet" },
+          { t: "I take rules and ethics seriously, even when no one checks", d: "Mindset", good: "Strong sense of ethics", gap: "Rules matter less to you than the work needs" },
+          { t: "I'm happy to keep learning as threats change", d: "Mindset", good: "Happy to keep learning", gap: "Constant change feels tiring" }
+        ]
+      },
+      {
+        id: "iot", title: "Embedded / IoT engineer",
+        blurb: "Works on devices that mix hardware and code. Tinkering, patience and physics matter most.",
+        traits: [
+          { t: "I enjoy tinkering with electronics or gadgets", d: "Interest", good: "Enjoys tinkering with electronics", gap: "Electronics don't draw you in yet" },
+          { t: "I like when code controls something physical", d: "Interest", good: "Likes code that controls real things", gap: "Physical devices aren't a big draw" },
+          { t: "I'm comfortable with physics and maths", d: "Skills", good: "Comfortable with physics and maths", gap: "Physics and maths need building" },
+          { t: "I have patience debugging problems I can't easily see", d: "Work style", good: "Patient debugging hidden problems", gap: "Hard-to-see bugs frustrate you" },
+          { t: "I'm fine working step by step with precise details", d: "Work style", good: "Fine with precise step-by-step work", gap: "Precise detail work is a struggle" },
+          { t: "I like understanding how things work inside", d: "Mindset", good: "Likes seeing how things work inside", gap: "Not much drive to look inside things" }
+        ]
+      }
+    ];
+    const st = this.state;
+    const c = careers.find((x) => x.id === st.career) || careers[0];
+    const scale = ["Not me", "A little", "Mostly", "Very me"];
+    const key = (i) => c.id + "-" + i;
+    const ans = st.answers;
+    const answeredIdx = c.traits.map((t, i) => i).filter((i) => ans[key(i)] !== undefined);
+    const total = c.traits.length;
+    const pct = (v) => Math.round((v / 3) * 100);
+    const overallNum = answeredIdx.length ? Math.round(answeredIdx.reduce((s, i) => s + pct(ans[key(i)]), 0) / answeredIdx.length) : 0;
+    const complete = answeredIdx.length === total;
+    const label = !answeredIdx.length ? "No answers yet" : (complete ? "" : "Provisional · ") + (overallNum >= 75 ? "Strong fit" : overallNum >= 55 ? "Moderate fit" : "Weak fit");
+    const color = !answeredIdx.length ? "#8FA39A" : overallNum >= 75 ? "#0A6B4B" : overallNum >= 55 ? "#D69A12" : "#B4452B";
+    const badgeColors = !answeredIdx.length ? "background:#E3E8E1;color:#4A5F57;" : overallNum >= 75 ? "background:#E3F2EA;color:#07503A;" : overallNum >= 55 ? "background:#FDF3D6;color:#5C3F00;" : "background:#FBEDE8;color:#8A2E16;";
+    const dimOrder = ["Interest", "Skills", "Work style", "Mindset"];
+    const dims = dimOrder.map((name) => {
+      const idxs = answeredIdx.filter((i) => c.traits[i].d === name);
+      const has = c.traits.some((t) => t.d === name);
+      if (!has) return null;
+      const v = idxs.length ? Math.round(idxs.reduce((s, i) => s + pct(ans[key(i)]), 0) / idxs.length) : null;
+      return { name, value: v === null ? "–" : v + "%", barStyle: "display:block;height:100%;border-radius:999px;background:" + (v === null ? "#8FA39A" : v >= 75 ? "#0A6B4B" : v >= 55 ? "#D69A12" : "#B4452B") + ";width:" + (v === null ? 0 : v) + "%;" };
+    }).filter(Boolean);
+    const strengths = answeredIdx.filter((i) => ans[key(i)] >= 2).map((i) => c.traits[i].good);
+    const gaps = answeredIdx.filter((i) => ans[key(i)] <= 1).map((i) => c.traits[i].gap);
+    let verdict = "Answer the statements on the left and your fit will appear here, with reasons.";
+    if (answeredIdx.length) {
+      if (!complete) verdict = "Keep going: " + (total - answeredIdx.length) + " more to a complete result.";
+      else if (overallNum >= 75) verdict = "Your answers line up well with what this career asks for. Next, test it with the try-out task in the full assessment.";
+      else if (overallNum >= 55) verdict = "A reasonable fit with some gaps. The gaps can often be worked on with practice, so try a small project before you decide.";
+      else verdict = "Your answers don't match this career well right now. That's useful to know before spending years on it. Try another career below.";
+    }
+    const chip = "font:inherit;font-weight:700;font-size:15px;padding:10px 16px;border-radius:999px;cursor:pointer;min-height:44px;";
+    const opt = "font:inherit;font-weight:700;font-size:15px;padding:10px 18px;border-radius:12px;cursor:pointer;min-height:44px;";
+    return {
+      careers: careers.map((x) => ({
+        label: x.title,
+        pressed: x.id === c.id ? "true" : "false",
+        style: chip + (x.id === c.id ? "background:#0A6B4B;color:#ffffff;border:2px solid #0A6B4B;" : "background:#ffffff;color:#10231C;border:2px solid #DDE3DC;"),
+        pick: () => this.setState({ career: x.id })
+      })),
+      others: careers.filter((x) => x.id !== c.id).map((x) => ({ label: x.title, pick: () => this.setState({ career: x.id }) })),
+      blurb: c.blurb,
+      title: c.title,
+      traits: c.traits.map((t, i) => ({
+        number: i + 1,
+        text: t.t,
+        dim: t.d,
+        options: scale.map((l, v) => ({
+          label: l,
+          pressed: ans[key(i)] === v ? "true" : "false",
+          style: opt + (ans[key(i)] === v ? "background:#E3F2EA;color:#07503A;border:2px solid #0A6B4B;" : "background:#ffffff;color:#10231C;border:2px solid #DDE3DC;"),
+          pick: () => this.setState({ answers: { ...ans, [key(i)]: v } })
+        }))
+      })),
+      overall: answeredIdx.length ? overallNum + "%" : "–",
+      label,
+      badgeStyle: "font-size:13px;font-weight:800;padding:5px 12px;border-radius:999px;white-space:nowrap;" + badgeColors,
+      barStyle: "height:100%;border-radius:999px;background:" + color + ";width:" + (answeredIdx.length ? overallNum : 0) + "%;",
+      progressNote: answeredIdx.length + " of " + total + " answered",
+      dims,
+      strengths: strengths.length ? strengths : ["Nothing yet, or no strong match so far"],
+      gaps: gaps.length ? gaps : ["No clear gaps so far"],
+      verdict
+    };
+  }
+}
+</script>
+</body>
+</html>

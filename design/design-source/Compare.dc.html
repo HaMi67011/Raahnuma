@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Raahnuma Compare Degrees</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a:hover,button:hover{filter:brightness(0.97)}
+a:focus-visible,button:focus-visible{outline:3px solid #1F5FAD;outline-offset:2px}
+</style>
+</helmet>
+<div style="width:100%;min-height:1060px;background:#F7F8F4;color:#10231C;font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.5">
+
+  <header style="background:#ffffff;border-bottom:1px solid #DDE3DC">
+    <div style="max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+      <a href="Main.dc.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#10231C;font-weight:800;font-size:21px">
+        <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0A6B4B"/><circle cx="16" cy="16" r="8.5" fill="none" stroke="#ffffff" stroke-width="2"/><path d="M19.5 12.5 17.2 17.2 12.5 19.5 14.8 14.8Z" fill="#F2B632"/></svg>
+        Raahnuma
+      </a>
+      <nav aria-label="Main" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;font-weight:600;font-size:15px">
+        <a href="Results.dc.html" style="color:#4A5F57;text-decoration:none">My results</a>
+        <a href="Roadmap.dc.html" style="color:#4A5F57;text-decoration:none">Plan my path</a>
+        <a href="Assessment.dc.html" style="background:#0A6B4B;color:#ffffff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:999px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">Take the free test</a>
+      </nav>
+    </div>
+  </header>
+
+  <main style="max-width:1160px;margin:0 auto;padding:36px 24px 64px">
+    <p style="margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#0A6B4B">Degree comparison</p>
+    <h1 style="margin:0 0 8px;font-size:clamp(28px,4vw,40px);font-weight:800;letter-spacing:-0.01em">CS, SE, AI, Cybersecurity, IoT… side by side</h1>
+    <p style="margin:0 0 24px;font-size:16px;color:#4A5F57;max-width:720px">Pick two or three degrees to compare what you study, how much maths you'll face, and the jobs they usually lead to.</p>
+
+    <div style="background:#ffffff;border:1px solid #DDE3DC;border-radius:18px;padding:18px 20px;margin-bottom:20px">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px">
+        <p style="margin:0;font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#4A5F57">Choose degrees to compare</p>
+        <p style="margin:0;font-size:14px;font-weight:700;color:#0A6B4B">{{ count }} of 3 selected</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <sc-for list="{{ chips }}" as="c" hint-placeholder-count="6">
+          <button onClick="{{ c.toggle }}" aria-pressed="{{ c.pressed }}" style="{{ c.style }}">{{ c.label }}</button>
+        </sc-for>
+      </div>
+    </div>
+
+    <div style="overflow-x:auto;background:#ffffff;border:1px solid #DDE3DC;border-radius:20px;box-shadow:0 10px 28px rgba(16,35,28,0.06)">
+      <div style="min-width:760px">
+        <div style="display:flex;align-items:stretch;border-bottom:1px solid #DDE3DC">
+          <div style="flex:0 0 170px;padding:18px 20px"></div>
+          <sc-for list="{{ heads }}" as="h" hint-placeholder-count="3">
+            <div style="{{ h.style }}">
+              <p style="margin:0;font-size:19px;font-weight:800">{{ h.name }}</p>
+            </div>
+          </sc-for>
+        </div>
+        <sc-for list="{{ rows }}" as="r" hint-placeholder-count="6">
+          <div style="{{ r.style }}">
+            <div style="flex:0 0 170px;padding:16px 20px;font-size:14px;font-weight:800;color:#4A5F57">{{ r.label }}</div>
+            <sc-for list="{{ r.cells }}" as="cell" hint-placeholder-count="3">
+              <div style="flex:1 1 0;min-width:0;padding:16px 20px;font-size:15px">
+                <span aria-hidden="true" style="color:#0A6B4B;letter-spacing:2px;font-size:16px">{{ cell.dots }}</span>
+                <span style="font-weight:{{ cell.weight }}">{{ cell.text }}</span>
+              </div>
+            </sc-for>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px">
+      <a href="Roadmap.dc.html" style="background:#0A6B4B;color:#ffffff;text-decoration:none;font-weight:700;font-size:16px;padding:14px 26px;border-radius:14px;min-height:44px;box-sizing:border-box">See universities and entry tests</a>
+      <a href="Assessment.dc.html" style="background:#ffffff;color:#10231C;text-decoration:none;font-weight:700;font-size:16px;padding:12px 24px;border-radius:14px;border:2px solid #DDE3DC;min-height:44px;box-sizing:border-box">Which one fits me?</a>
+    </div>
+
+    <p style="margin:24px 0 0;padding:16px 20px;background:#FDF3D6;border-radius:14px;font-size:14px;color:#5C3F00"><strong>SAMPLE · UNVERIFIED.</strong> Ratings and descriptions are a simple guide for illustration. Programs differ by university, so always check each university's curriculum and official admission pages.</p>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1060}}'>
+class Component extends DCLogic {
+  state = { picked: ["cs", "se", "ai"] };
+
+  renderVals() {
+    const degrees = [
+      { id: "cs", name: "Computer Science", color: "#0A6B4B", focus: "Algorithms, data structures, theory and how computing works.", fit: "Puzzles, logic, understanding why things work.", maths: 4, hw: "Mostly software", jobs: "Software developer, ML engineer, researcher", offered: "BS" },
+      { id: "se", name: "Software Engineering", color: "#1F5FAD", focus: "Designing, building, testing and maintaining large software in teams.", fit: "Building products, teamwork, clear processes.", maths: 3, hw: "Software", jobs: "Software engineer, QA engineer, developer", offered: "BS" },
+      { id: "ai", name: "Data Science / AI", color: "#7A4BB8", focus: "Statistics, machine learning and working with data.", fit: "Numbers, patterns, experimenting with data.", maths: 5, hw: "Software and data", jobs: "Data analyst, ML engineer, AI engineer", offered: "BS" },
+      { id: "cy", name: "Cybersecurity", color: "#B4452B", focus: "Networks, systems, defence and ethical hacking.", fit: "Finding weak points, how systems break.", maths: 3, hw: "Software and networks", jobs: "Security analyst, SOC analyst", offered: "BS" },
+      { id: "ce", name: "Computer Engineering", color: "#B7791F", focus: "Digital hardware, embedded systems and software that runs on it.", fit: "Electronics and code together.", maths: 4, hw: "Hardware and software", jobs: "Embedded developer, firmware, systems engineer", offered: "BE or BS" },
+      { id: "rb", name: "Robotics / IoT", color: "#0F7C8A", focus: "Sensors, control and connected devices that act in the real world.", fit: "Building physical things that move or sense.", maths: 4, hw: "Hardware, software and control", jobs: "Robotics engineer, automation, IoT developer", offered: "A specialization inside engineering degrees; a BS at some universities" }
+    ];
+    const picked = this.state.picked;
+    const sel = picked.map((id) => degrees.find((d) => d.id === id)).filter(Boolean);
+    const mathsText = ["", "Light", "Moderate", "Moderate", "High", "Very high"];
+    const dots = (n) => "●".repeat(n) + "○".repeat(5 - n);
+    const rowDefs = [
+      { label: "What you study", key: "focus" },
+      { label: "Good fit if you like", key: "fit" },
+      { label: "Maths level", key: "maths" },
+      { label: "Hardware or software", key: "hw" },
+      { label: "Typical first jobs", key: "jobs" },
+      { label: "Usually offered as", key: "offered" }
+    ];
+    const chipBase = "font:inherit;font-weight:700;font-size:15px;padding:10px 16px;border-radius:999px;cursor:pointer;min-height:44px;";
+    return {
+      count: picked.length,
+      chips: degrees.map((d) => {
+        const on = picked.indexOf(d.id) !== -1;
+        return {
+          label: d.name,
+          pressed: on ? "true" : "false",
+          style: chipBase + (on ? "background:#0A6B4B;color:#ffffff;border:2px solid #0A6B4B;" : "background:#ffffff;color:#10231C;border:2px solid #DDE3DC;"),
+          toggle: () => {
+            const cur = this.state.picked;
+            if (on) {
+              if (cur.length > 2) this.setState({ picked: cur.filter((x) => x !== d.id) });
+            } else {
+              const next = cur.concat([d.id]);
+              this.setState({ picked: next.length > 3 ? next.slice(1) : next });
+            }
+          }
+        };
+      }),
+      heads: sel.map((d) => ({
+        name: d.name,
+        style: "flex:1 1 0;min-width:0;padding:18px 20px;border-top:5px solid " + d.color + ";"
+      })),
+      rows: rowDefs.map((r, i) => ({
+        label: r.label,
+        style: "display:flex;align-items:stretch;border-bottom:1px solid #EEF1EC;" + (i % 2 === 0 ? "background:#ffffff;" : "background:#FAFBF8;"),
+        cells: sel.map((d) => ({
+          dots: r.key === "maths" ? dots(d.maths) : "",
+          text: r.key === "maths" ? mathsText[d.maths] : d[r.key],
+          weight: r.key === "maths" ? "700" : "500"
+        }))
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

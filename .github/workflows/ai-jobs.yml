@@ -1,0 +1,45 @@
+name: AI Jobs Processor
+
+on:
+  schedule:
+    # Run every 10 minutes during peak hours, hourly otherwise
+    # Peak: 8am-10pm PKT (3am-5pm UTC)
+    - cron: '*/10 3-17 * * *'
+    # Off-peak: hourly
+    - cron: '0 18-23 * * *'
+    - cron: '0 0-2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  process-ai-jobs:
+    name: Process AI Evaluation Queue
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build packages
+        run: npm run build
+
+      - name: Process AI jobs
+        run: |
+          curl -X POST "${{ secrets.API_BASE_URL }}/api/cron/ai-jobs" \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" \
+            -H "Content-Type: application/json" \
+            -d '{"batchSize": 10}'
+        env:
+          API_BASE_URL: ${{ secrets.API_BASE_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}

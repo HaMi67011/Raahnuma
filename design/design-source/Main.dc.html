@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Raahnuma Home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a:hover,button:hover{filter:brightness(0.96)}
+a:focus-visible,button:focus-visible{outline:3px solid #1F5FAD;outline-offset:2px}
+</style>
+</helmet>
+<div style="width:100%;background:#F7F8F4;color:#10231C;font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.5">
+
+  <header style="background:#ffffff;border-bottom:1px solid #DDE3DC">
+    <div style="max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px">
+      <a href="Main.dc.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#10231C;font-weight:800;font-size:21px">
+        <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0A6B4B"/><circle cx="16" cy="16" r="8.5" fill="none" stroke="#ffffff" stroke-width="2"/><path d="M19.5 12.5 17.2 17.2 12.5 19.5 14.8 14.8Z" fill="#F2B632"/></svg>
+        Raahnuma
+      </a>
+      <nav aria-label="Main" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;font-weight:600;font-size:15px">
+        <a href="#how" style="color:#4A5F57;text-decoration:none">How it works</a>
+        <a href="Compare.dc.html" style="color:#4A5F57;text-decoration:none">Compare degrees</a>
+        <a href="Roadmap.dc.html" style="color:#4A5F57;text-decoration:none">Plan your path</a>
+        <span style="display:flex;gap:4px;padding:4px;background:#F7F8F4;border:1px solid #DDE3DC;border-radius:999px">
+          <button onClick="{{ setEn }}" aria-pressed="{{ enPressed }}" style="{{ enBtn }}">EN</button>
+          <button onClick="{{ setUr }}" aria-pressed="{{ urPressed }}" style="{{ urBtn }}">اردو</button>
+        </span>
+        <a href="Assessment.dc.html" style="background:#0A6B4B;color:#ffffff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:999px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">Take the free test</a>
+      </nav>
+    </div>
+  </header>
+
+  <section style="max-width:1160px;margin:0 auto;padding:56px 24px 72px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+    <div style="flex:1 1 480px;min-width:0">
+      <span style="display:inline-block;background:#FDF3D6;color:#5C3F00;font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px;margin-bottom:20px">Free for students · Built for Pakistan first</span>
+
+      <sc-if value="{{ isEn }}" hint-placeholder-val="{{ true }}">
+        <div>
+          <h1 style="margin:0 0 20px;font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-0.02em;font-weight:800">Not sure what to study after FSc? Find what fits you, then get the exact path.</h1>
+          <p style="margin:0 0 28px;font-size:18px;color:#4A5F57;max-width:560px">Take a short, honest assessment. We match you with careers, explain the degrees in plain language, and show the entry tests, universities and deadlines, each with an official source.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px">
+            <a href="Assessment.dc.html" style="background:#0A6B4B;color:#ffffff;text-decoration:none;font-weight:700;font-size:17px;padding:15px 26px;border-radius:14px;min-height:44px;box-sizing:border-box">Start the free assessment</a>
+            <a href="Compare.dc.html" style="background:#ffffff;color:#10231C;text-decoration:none;font-weight:700;font-size:17px;padding:13px 24px;border-radius:14px;border:2px solid #DDE3DC;min-height:44px;box-sizing:border-box">See how degrees compare</a>
+          </div>
+          <p style="margin:18px 0 0;font-size:14px;color:#4A5F57">About 15 minutes · No account needed · Guidance, not a verdict</p>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ isUr }}" hint-placeholder-val="{{ false }}">
+        <div dir="rtl" style="font-family:'Noto Naskh Arabic','Plus Jakarta Sans',system-ui,sans-serif;text-align:right">
+          <h1 style="margin:0 0 20px;font-size:clamp(34px,5vw,54px);line-height:1.4;font-weight:700">ایف ایس سی کے بعد کیا کریں؟ اپنا راستہ جانیں</h1>
+          <p style="margin:0 0 28px;font-size:20px;line-height:1.9;color:#4A5F57;max-width:560px">اپنی دلچسپی اور صلاحیت کے مطابق کیریئر چنیں، اور داخلے کا پورا راستہ ایک جگہ دیکھیں۔</p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px">
+            <a href="Assessment.dc.html" style="background:#0A6B4B;color:#ffffff;text-decoration:none;font-weight:700;font-size:18px;padding:13px 26px;border-radius:14px;min-height:44px;box-sizing:border-box">مفت ٹیسٹ شروع کریں</a>
+            <a href="Compare.dc.html" style="background:#ffffff;color:#10231C;text-decoration:none;font-weight:700;font-size:18px;padding:11px 24px;border-radius:14px;border:2px solid #DDE3DC;min-height:44px;box-sizing:border-box">ڈگریوں کا موازنہ</a>
+          </div>
+        </div>
+      </sc-if>
+    </div>
+
+    <div style="flex:1 1 420px;min-width:0;background:#ffffff;border:1px solid #DDE3DC;border-radius:22px;padding:26px;box-shadow:0 12px 32px rgba(16,35,28,0.08)">
+      <p style="margin:0 0 4px;font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#0A6B4B">Try it</p>
+      <h2 style="margin:0 0 16px;font-size:22px;font-weight:800">What are you curious about?</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px">
+        <sc-for list="{{ fields }}" as="f" hint-placeholder-count="4">
+          <button onClick="{{ f.pick }}" aria-pressed="{{ f.pressed }}" style="{{ f.chipStyle }}">{{ f.label }}</button>
+        </sc-for>
+      </div>
+      <div style="background:#E3F2EA;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:16px">
+        <div>
+          <p style="margin:0 0 2px;font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#07503A">Careers you could explore</p>
+          <p style="margin:0;font-size:16px;font-weight:600">{{ sel.careers }}</p>
+        </div>
+        <div style="border-top:1px solid #B9DCC9"></div>
+        <div>
+          <p style="margin:0 0 2px;font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#07503A">Degrees that lead there</p>
+          <p style="margin:0;font-size:16px;font-weight:600">{{ sel.degrees }}</p>
+        </div>
+        <div style="border-top:1px solid #B9DCC9"></div>
+        <div>
+          <p style="margin:0 0 2px;font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#07503A">Entry tests to know about</p>
+          <p style="margin:0;font-size:16px;font-weight:600">{{ sel.tests }}</p>
+        </div>
+      </div>
+      <a href="Assessment.dc.html" style="display:inline-block;margin-top:18px;color:#0A6B4B;font-weight:700;text-decoration:none;min-height:44px;line-height:44px">Take the test to see what actually fits you →</a>
+    </div>
+  </section>
+
+  <section id="how" style="background:#ffffff;border-top:1px solid #DDE3DC;border-bottom:1px solid #DDE3DC">
+    <div style="max-width:1160px;margin:0 auto;padding:72px 24px">
+      <h2 style="margin:0 0 8px;font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-0.01em">From confused to confident in three steps</h2>
+      <p style="margin:0 0 36px;font-size:17px;color:#4A5F57;max-width:640px">Most students pick a degree from hearsay. Raahnuma starts with the career, then the degree, then the university.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:20px">
+        <div style="flex:1 1 300px;min-width:0;background:#F7F8F4;border:1px solid #DDE3DC;border-radius:20px;padding:26px">
+          <div style="width:48px;height:48px;border-radius:14px;background:#E3F2EA;display:flex;align-items:center;justify-content:center;margin-bottom:16px">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A6B4B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          </div>
+          <p style="margin:0 0 4px;font-size:13px;font-weight:700;color:#0A6B4B">STEP 1 · DISCOVER</p>
+          <h3 style="margin:0 0 8px;font-size:21px;font-weight:800">Learn what careers really are</h3>
+          <p style="margin:0;color:#4A5F57">Plain-language pages on what people do all day, the skills needed, demand, and the first job you could realistically get.</p>
+        </div>
+        <div style="flex:1 1 300px;min-width:0;background:#F7F8F4;border:1px solid #DDE3DC;border-radius:20px;padding:26px">
+          <div style="width:48px;height:48px;border-radius:14px;background:#FDF3D6;display:flex;align-items:center;justify-content:center;margin-bottom:16px">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7A5200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 4V2M12 22v-2M4 12H2M22 12h-2"/></svg>
+          </div>
+          <p style="margin:0 0 4px;font-size:13px;font-weight:700;color:#7A5200">STEP 2 · MATCH</p>
+          <h3 style="margin:0 0 8px;font-size:21px;font-weight:800">See if it actually suits you</h3>
+          <p style="margin:0;color:#4A5F57">Interest, aptitude and work-style questions plus a small real try-out task. Results show why, including your gaps and how to close them.</p>
+        </div>
+        <div style="flex:1 1 300px;min-width:0;background:#F7F8F4;border:1px solid #DDE3DC;border-radius:20px;padding:26px">
+          <div style="width:48px;height:48px;border-radius:14px;background:#E4EEF9;display:flex;align-items:center;justify-content:center;margin-bottom:16px">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1F5FAD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></svg>
+          </div>
+          <p style="margin:0 0 4px;font-size:13px;font-weight:700;color:#1F5FAD">STEP 3 · PLAN</p>
+          <h3 style="margin:0 0 8px;font-size:21px;font-weight:800">Get the exact route</h3>
+          <p style="margin:0;color:#4A5F57">Degrees, entry tests, a university shortlist with official links, required documents, and a timeline built backward from deadlines.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1160px;margin:0 auto;padding:72px 24px">
+    <h2 style="margin:0 0 8px;font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-0.01em">Where are you right now?</h2>
+    <p style="margin:0 0 32px;font-size:17px;color:#4A5F57">Pick the starting point that sounds like you. You can switch any time.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:20px">
+      <div style="flex:1 1 420px;min-width:0;background:#ffffff;border:2px solid #0A6B4B;border-radius:22px;padding:30px">
+        <p style="margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:0.06em;color:#0A6B4B">EXPLORE</p>
+        <h3 style="margin:0 0 10px;font-size:24px;font-weight:800">"I don't know what fits me."</h3>
+        <p style="margin:0 0 18px;color:#4A5F57">We ask about your interests, strengths and work style, then suggest careers that match, with reasons.</p>
+        <a href="Assessment.dc.html" style="display:inline-block;background:#0A6B4B;color:#ffffff;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:12px;min-height:44px;box-sizing:border-box">Find careers for me</a>
+      </div>
+      <div style="flex:1 1 420px;min-width:0;background:#ffffff;border:2px solid #DDE3DC;border-radius:22px;padding:30px">
+        <p style="margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:0.06em;color:#7A5200">VERIFY</p>
+        <h3 style="margin:0 0 10px;font-size:24px;font-weight:800">"I already have a career in mind."</h3>
+        <p style="margin:0 0 18px;color:#4A5F57">Choose a career, like software engineer, and we test how well you fit it, with an honest answer and alternatives.</p>
+        <a href="Verify.dc.html" style="display:inline-block;background:#FDF3D6;color:#10231C;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:12px;border:2px solid #F2B632;min-height:44px;box-sizing:border-box">Check my choice</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#ffffff;border-top:1px solid #DDE3DC;border-bottom:1px solid #DDE3DC">
+    <div style="max-width:1160px;margin:0 auto;padding:72px 24px">
+      <h2 style="margin:0 0 8px;font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-0.01em">CS, SE, AI, Cybersecurity, IoT… what's the difference?</h2>
+      <p style="margin:0 0 32px;font-size:17px;color:#4A5F57;max-width:680px">The names sound alike but the work, the maths and the jobs differ. Compare them side by side before you choose.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;margin-bottom:28px">
+        <div style="flex:1 1 320px;min-width:0;background:#F7F8F4;border:1px solid #DDE3DC;border-radius:16px;padding:18px 20px"><p style="margin:0 0 2px;font-weight:800">Computer Science</p><p style="margin:0;color:#4A5F57;font-size:15px">Algorithms, theory, how computing works.</p></div>
+        <div style="flex:1 1 320px;min-width:0;background:#F7F8F4;border:1px solid #DDE3DC;border-radius:16px;padding:18px 20px"><p style="margin:0 0 2px;font-weight:800">Software Engineering</p><p style="margin:0;color:#4A5F57;font-size:15px">Building and maintaining large software in a team.</p></div>
+        <div style="flex:1 1 320px;min-width:0;background:#F7F8F4;border:1px solid #DDE3DC;border-radius:16px;padding:18px 20px"><p style="margin:0 0 2px;font-weight:800">Data Science / AI</p><p style="margin:0;color:#4A5F57;font-size:15px">Learning from data: statistics and machine learning.</p></div>
+        <div style="flex:1 1 320px;min-width:0;background:#F7F8F4;border:1px solid #DDE3DC;border-radius:16px;padding:18px 20px"><p style="margin:0 0 2px;font-weight:800">Cybersecurity</p><p style="margin:0;color:#4A5F57;font-size:15px">Protecting systems: networks and ethical hacking.</p></div>
+        <div style="flex:1 1 320px;min-width:0;background:#F7F8F4;border:1px solid #DDE3DC;border-radius:16px;padding:18px 20px"><p style="margin:0 0 2px;font-weight:800">Computer Engineering</p><p style="margin:0;color:#4A5F57;font-size:15px">Hardware and software working together.</p></div>
+        <div style="flex:1 1 320px;min-width:0;background:#F7F8F4;border:1px solid #DDE3DC;border-radius:16px;padding:18px 20px"><p style="margin:0 0 2px;font-weight:800">Robotics / IoT</p><p style="margin:0;color:#4A5F57;font-size:15px">Sensors, control and connected devices.</p></div>
+      </div>
+      <a href="Compare.dc.html" style="display:inline-block;background:#0A6B4B;color:#ffffff;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:12px;min-height:44px;box-sizing:border-box">Compare degrees side by side</a>
+    </div>
+  </section>
+
+  <section style="background:#07503A;color:#ffffff">
+    <div style="max-width:1160px;margin:0 auto;padding:72px 24px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+      <div style="flex:1 1 440px;min-width:0">
+        <h2 style="margin:0 0 14px;font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-0.01em">Facts you can check, not rumours</h2>
+        <p style="margin:0 0 18px;font-size:17px;color:#D7EBDF;max-width:520px">Admission details change every year. So every date, fee and requirement on Raahnuma shows its source and when it was last verified.</p>
+        <ul style="margin:0;padding-left:20px;color:#ffffff;display:flex;flex-direction:column;gap:8px;font-size:16px">
+          <li>Official links on every university and test page</li>
+          <li>Anything we haven't confirmed is clearly marked</li>
+          <li>Spot a mistake? Report it and we review it</li>
+          <li>Results are guidance, never a verdict about you</li>
+        </ul>
+      </div>
+      <div style="flex:1 1 380px;min-width:0;background:#ffffff;color:#10231C;border-radius:20px;padding:24px">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:14px">
+          <p style="margin:0;font-weight:800;font-size:18px">Entry test: [Test name]</p>
+          <span style="background:#FDF3D6;color:#5C3F00;font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px">SAMPLE · UNVERIFIED</span>
+        </div>
+        <div style="display:flex;flex-direction:column;font-size:15px">
+          <div style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #DDE3DC"><span style="color:#4A5F57">Application deadline</span><strong>[date to be verified]</strong></div>
+          <div style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #DDE3DC"><span style="color:#4A5F57">Source</span><strong>Official admissions page</strong></div>
+          <div style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #DDE3DC"><span style="color:#4A5F57">Last verified</span><strong>[date]</strong></div>
+        </div>
+        <button style="margin-top:12px;font:inherit;font-weight:700;font-size:14px;background:#ffffff;color:#10231C;border:2px solid #DDE3DC;border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer">Report an error</button>
+      </div>
+    </div>
+  </section>
+
+  <footer style="max-width:1160px;margin:0 auto;padding:40px 24px 48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;color:#4A5F57;font-size:14px">
+    <p style="margin:0;max-width:640px">Raahnuma is a working name. Guidance is informational. Always confirm details on the official university website before you apply.</p>
+    <p style="margin:0">Privacy · Terms · Contact</p>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2440}}'>
+class Component extends DCLogic {
+  state = { lang: "en", field: "cs" };
+
+  renderVals() {
+    const lang = this.state.lang;
+    const field = this.state.field;
+    const fields = [
+      { id: "cs", label: "Computer Science", careers: "Software engineer · Data scientist · Security analyst", degrees: "BS CS · BS Software Eng. · BS AI · BS Cyber Security", tests: "NET, FAST test, ECAT and others, with dates and links" },
+      { id: "eng", label: "Engineering", careers: "Electrical · Mechanical · Civil · Mechatronics engineer", degrees: "BE / BS in Electrical, Mechanical, Civil, Mechatronics", tests: "ECAT, NET and others, with dates and links" },
+      { id: "robo", label: "Robotics & IoT", careers: "Robotics engineer · Embedded developer · IoT specialist", degrees: "Specializations inside Electrical, Computer or Mechatronics", tests: "Same tests as the parent engineering degree" },
+      { id: "data", label: "Data & AI", careers: "Data analyst · ML engineer · AI engineer", degrees: "BS Data Science · BS AI · BS CS", tests: "University-specific tests, with dates and links" }
+    ];
+    const sel = fields.find((f) => f.id === field) || fields[0];
+    const base = "font:inherit;font-weight:700;font-size:15px;padding:10px 16px;border-radius:999px;cursor:pointer;min-height:44px;";
+    const on = "background:#0A6B4B;color:#ffffff;border:2px solid #0A6B4B;";
+    const off = "background:#ffffff;color:#10231C;border:2px solid #DDE3DC;";
+    const tb = "font:inherit;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;cursor:pointer;min-height:36px;";
+    return {
+      isEn: lang === "en",
+      isUr: lang === "ur",
+      enPressed: lang === "en" ? "true" : "false",
+      urPressed: lang === "ur" ? "true" : "false",
+      enBtn: tb + (lang === "en" ? "background:#0A6B4B;color:#ffffff;border:0;" : "background:transparent;color:#10231C;border:0;"),
+      urBtn: tb + (lang === "ur" ? "background:#0A6B4B;color:#ffffff;border:0;" : "background:transparent;color:#10231C;border:0;"),
+      setEn: () => this.setState({ lang: "en" }),
+      setUr: () => this.setState({ lang: "ur" }),
+      sel,
+      fields: fields.map((f) => ({
+        label: f.label,
+        pressed: f.id === field ? "true" : "false",
+        chipStyle: base + (f.id === field ? on : off),
+        pick: () => this.setState({ field: f.id })
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+name: Keepalive
+
+on:
+  schedule:
+    # Monthly on the 1st at 00:00 UTC
+    - cron: '0 0 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  keepalive:
+    name: Database Keepalive
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping health endpoint
+        run: |
+          response=$(curl -s -w "%{http_code}" -o /dev/null "${{ secrets.HEALTH_ENDPOINT }}")
+          if [ "$response" != "200" ]; then
+            echo "Health check failed with status $response"
+            exit 1
+          fi
+          echo "Health check passed"
+
+      - name: Create keepalive record
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          echo "keepalive: $(date -u +'%Y-%m-%dT%H:%M:%SZ')" >> keepalive.log
+          git add keepalive.log
+          git commit -m "chore: monthly keepalive $(date -u +'%Y-%m-%d') [skip ci]" || echo "No changes to commit"
+          git push
+
+      - name: Verify scheduled workflows enabled
+        run: |
+          # This workflow running proves scheduled workflows are enabled
+          echo "Scheduled workflows are active"

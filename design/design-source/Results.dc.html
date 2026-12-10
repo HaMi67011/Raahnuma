@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Raahnuma Results</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a:hover,button:hover{filter:brightness(0.97)}
+a:focus-visible,button:focus-visible{outline:3px solid #1F5FAD;outline-offset:2px}
+</style>
+</helmet>
+<div style="width:100%;min-height:1180px;background:#F7F8F4;color:#10231C;font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.5">
+
+  <header style="background:#ffffff;border-bottom:1px solid #DDE3DC">
+    <div style="max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+      <a href="Main.dc.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#10231C;font-weight:800;font-size:21px">
+        <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0A6B4B"/><circle cx="16" cy="16" r="8.5" fill="none" stroke="#ffffff" stroke-width="2"/><path d="M19.5 12.5 17.2 17.2 12.5 19.5 14.8 14.8Z" fill="#F2B632"/></svg>
+        Raahnuma
+      </a>
+      <nav aria-label="Main" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;font-weight:600;font-size:15px">
+        <a href="Assessment.dc.html" style="color:#4A5F57;text-decoration:none">Retake assessment</a>
+        <a href="Compare.dc.html" style="color:#4A5F57;text-decoration:none">Compare degrees</a>
+        <a href="Roadmap.dc.html" style="background:#0A6B4B;color:#ffffff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:999px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">Plan my path</a>
+      </nav>
+    </div>
+  </header>
+
+  <main style="max-width:1160px;margin:0 auto;padding:36px 24px 64px">
+    <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin-bottom:8px">
+      <div>
+        <p style="margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#0A6B4B">Your results · Explore mode</p>
+        <h1 style="margin:0;font-size:clamp(28px,4vw,40px);font-weight:800;letter-spacing:-0.01em">Careers that fit you, and why</h1>
+      </div>
+      <span style="background:#FDF3D6;color:#5C3F00;font-size:12px;font-weight:800;padding:6px 12px;border-radius:999px">SAMPLE RESULT · DEMO NUMBERS</span>
+    </div>
+    <p style="margin:0 0 28px;font-size:16px;color:#4A5F57;max-width:720px">These suggestions come from your answers, using rules we can show you. They are guidance, not a verdict. Pick a career to see the reasons, then retake the test any time.</p>
+
+    <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+
+      <div style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:12px">
+        <sc-for list="{{ careers }}" as="c" hint-placeholder-count="4">
+          <button onClick="{{ c.pick }}" aria-pressed="{{ c.pressed }}" style="{{ c.cardStyle }}">
+            <span style="display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%">
+              <span style="font-size:18px;font-weight:800">{{ c.title }}</span>
+              <span style="{{ c.badgeStyle }}">{{ c.label }}</span>
+            </span>
+            <span style="display:flex;align-items:center;gap:12px;width:100%;margin-top:10px">
+              <span style="flex:1 1 auto;height:8px;background:#E3E8E1;border-radius:999px;overflow:hidden"><span style="{{ c.barStyle }}"></span></span>
+              <span style="font-size:15px;font-weight:800">{{ c.score }}%</span>
+            </span>
+          </button>
+        </sc-for>
+      </div>
+
+      <section style="flex:2 1 520px;min-width:0;background:#ffffff;border:1px solid #DDE3DC;border-radius:22px;padding:30px;box-shadow:0 10px 28px rgba(16,35,28,0.06)">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:6px">
+          <h2 style="margin:0;font-size:28px;font-weight:800">{{ sel.title }}</h2>
+          <span style="{{ sel.badgeStyle }}">{{ sel.label }} fit · {{ sel.score }}%</span>
+        </div>
+        <p style="margin:0 0 22px;font-size:16px;color:#4A5F57">{{ sel.summary }}</p>
+
+        <h3 style="margin:0 0 12px;font-size:15px;font-weight:800;letter-spacing:0.04em;text-transform:uppercase;color:#4A5F57">How you scored by area</h3>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:26px">
+          <sc-for list="{{ dims }}" as="d" hint-placeholder-count="5">
+            <div style="display:flex;align-items:center;gap:14px">
+              <span style="flex:0 0 118px;font-size:15px;font-weight:600">{{ d.name }}</span>
+              <span style="flex:1 1 auto;height:12px;background:#E3E8E1;border-radius:999px;overflow:hidden"><span style="{{ d.barStyle }}"></span></span>
+              <span style="flex:0 0 54px;text-align:right;font-size:15px;font-weight:800">{{ d.value }}%</span>
+            </div>
+          </sc-for>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:22px">
+          <div style="flex:1 1 240px;min-width:0;background:#E3F2EA;border-radius:16px;padding:18px 20px">
+            <h3 style="margin:0 0 8px;font-size:16px;font-weight:800;color:#07503A">Your strengths</h3>
+            <ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px">
+              <sc-for list="{{ strengths }}" as="s" hint-placeholder-count="3"><li>{{ s }}</li></sc-for>
+            </ul>
+          </div>
+          <div style="flex:1 1 240px;min-width:0;background:#FBEDE8;border-radius:16px;padding:18px 20px">
+            <h3 style="margin:0 0 8px;font-size:16px;font-weight:800;color:#8A2E16">Gaps to work on</h3>
+            <ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px">
+              <sc-for list="{{ gaps }}" as="g" hint-placeholder-count="2"><li>{{ g }}</li></sc-for>
+            </ul>
+          </div>
+        </div>
+
+        <div style="background:#E4EEF9;border-radius:16px;padding:18px 20px;margin-bottom:22px">
+          <h3 style="margin:0 0 8px;font-size:16px;font-weight:800;color:#174A87">Your next steps</h3>
+          <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px;font-size:15px">
+            <sc-for list="{{ steps }}" as="t" hint-placeholder-count="3"><li>{{ t }}</li></sc-for>
+          </ol>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+          <a href="Roadmap.dc.html" style="background:#0A6B4B;color:#ffffff;text-decoration:none;font-weight:700;font-size:16px;padding:14px 26px;border-radius:14px;min-height:44px;box-sizing:border-box">Plan my path to this career</a>
+          <a href="Compare.dc.html" style="background:#ffffff;color:#10231C;text-decoration:none;font-weight:700;font-size:16px;padding:12px 24px;border-radius:14px;border:2px solid #DDE3DC;min-height:44px;box-sizing:border-box">Compare the degrees</a>
+        </div>
+      </section>
+    </div>
+
+    <p style="margin:28px 0 0;padding:16px 20px;background:#ffffff;border:1px solid #DDE3DC;border-radius:14px;font-size:14px;color:#4A5F57">A short online test can't measure a person precisely. Use these results as a starting point, talk to people working in the field, and confirm admission details on official university sites.</p>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1180}}'>
+class Component extends DCLogic {
+  state = { pick: "se" };
+
+  renderVals() {
+    const data = [
+      {
+        id: "se", title: "Software engineer", score: 86,
+        summary: "Builds and maintains software products. You enjoy making things and sticking with hard problems, and you did well on logic.",
+        dims: { Interest: 90, Aptitude: 82, "Work style": 78, Values: 80, "Try-out": 92 },
+        strengths: ["Strong interest in building things", "Solved the try-out program correctly", "Comfortable working alone on long problems"],
+        gaps: ["Less experience with team-based projects", "Maths speed can improve with practice"],
+        steps: ["Finish a free beginner programming course", "Build one small project and show it to someone", "Compare CS and Software Engineering degrees"]
+      },
+      {
+        id: "ds", title: "Data scientist", score: 78,
+        summary: "Finds patterns in data and builds models. Your interest in numbers is high, but this path leans on statistics.",
+        dims: { Interest: 80, Aptitude: 76, "Work style": 70, Values: 78, "Try-out": 84 },
+        strengths: ["Likes finding patterns in numbers", "Good result on the pattern puzzle"],
+        gaps: ["Statistics is a core skill and needs building", "Prefers defined tasks; data work is often open-ended"],
+        steps: ["Try a short free statistics and Python course", "Look at BS Data Science and BS AI programs", "Re-run Verify mode for this career after the course"]
+      },
+      {
+        id: "cy", title: "Cybersecurity analyst", score: 64,
+        summary: "Protects systems and finds weak points. A reasonable fit; your interest is moderate and networks are new to you.",
+        dims: { Interest: 66, Aptitude: 70, "Work style": 60, Values: 62, "Try-out": 58 },
+        strengths: ["Enjoys long puzzles", "Solid logic results"],
+        gaps: ["No exposure yet to networks or systems", "Interest in security work is only moderate"],
+        steps: ["Read two beginner pages on how networks work", "Try a free capture-the-flag practice site", "Check which universities offer a dedicated degree"]
+      },
+      {
+        id: "iot", title: "Embedded / IoT engineer", score: 52,
+        summary: "Works on devices that mix hardware and code. This is a weaker fit right now, mainly on interest, but it can change with exposure.",
+        dims: { Interest: 48, Aptitude: 62, "Work style": 55, Values: 50, "Try-out": 46 },
+        strengths: ["Good logical aptitude", "Open to studying away from home"],
+        gaps: ["Little interest in hardware so far", "Try-out task did not go as well"],
+        steps: ["Watch a short demo of a simple Arduino project", "Re-take the hardware questions after trying it", "Keep Computer Engineering as an option, not a first choice"]
+      }
+    ];
+    const sel = data.find((d) => d.id === this.state.pick) || data[0];
+    const labelFor = (s) => (s >= 75 ? "Strong" : s >= 55 ? "Moderate" : "Weak");
+    const badgeColors = (s) => (s >= 75 ? "background:#E3F2EA;color:#07503A;" : s >= 55 ? "background:#FDF3D6;color:#5C3F00;" : "background:#FBEDE8;color:#8A2E16;");
+    const barColor = (s) => (s >= 75 ? "#0A6B4B" : s >= 55 ? "#D69A12" : "#B4452B");
+    const badge = (s) => "font-size:13px;font-weight:800;padding:5px 12px;border-radius:999px;white-space:nowrap;" + badgeColors(s);
+    return {
+      careers: data.map((d) => ({
+        title: d.title,
+        score: d.score,
+        label: labelFor(d.score),
+        pressed: d.id === sel.id ? "true" : "false",
+        badgeStyle: badge(d.score),
+        barStyle: "display:block;height:100%;border-radius:999px;width:" + d.score + "%;background:" + barColor(d.score) + ";",
+        cardStyle: "font:inherit;text-align:left;display:flex;flex-direction:column;align-items:flex-start;width:100%;padding:18px 20px;border-radius:18px;cursor:pointer;color:#10231C;box-sizing:border-box;" + (d.id === sel.id ? "background:#ffffff;border:2px solid #0A6B4B;box-shadow:0 8px 20px rgba(10,107,75,0.14);" : "background:#ffffff;border:2px solid #DDE3DC;"),
+        pick: () => this.setState({ pick: d.id })
+      })),
+      sel: { title: sel.title, score: sel.score, label: labelFor(sel.score), summary: sel.summary, badgeStyle: badge(sel.score) },
+      dims: Object.keys(sel.dims).map((k) => ({
+        name: k,
+        value: sel.dims[k],
+        barStyle: "display:block;height:100%;border-radius:999px;width:" + sel.dims[k] + "%;background:" + barColor(sel.dims[k]) + ";"
+      })),
+      strengths: sel.strengths,
+      gaps: sel.gaps,
+      steps: sel.steps
+    };
+  }
+}
+</script>
+</body>
+</html>

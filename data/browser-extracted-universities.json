@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "extracted_at": "2026-12-04T23:51:23.000Z",
+  "extraction_method": "chrome_devtools_live_browser",
+  "universities": [
+    {
+      "university_id": "uni_institute_of_business_administration",
+      "programs_url": "https://www.iba.edu.pk/undergraduate.php",
+      "programs": [
+        "BBA",
+        "BS Business Analytics",
+        "BS Accounting & Finance",
+        "BS Computer Science",
+        "BS Economics",
+        "BS Mathematics",
+        "BS Social Sciences & Liberal Arts"
+      ],
+      "fees_url": "https://www.iba.edu.pk/fee-structure.php",
+      "fees": [
+        { "label": "Tuition Fee (Undergraduate)", "amount": 31500, "currency": "PKR", "frequency": "per_credit_hour" },
+        { "label": "Admission Charges (One-time)", "amount": 125000, "currency": "PKR", "frequency": "one_time" },
+        { "label": "Student Activity Charges", "amount": 7000, "currency": "PKR", "frequency": "per_semester" }
+      ]
+    },
+    {
+      "university_id": "uni_pakistan_institute_of_engineering_and_applied_sciences",
+      "programs_url": "https://admissions.pieas.edu.pk/Admissions/BS.html",
+      "programs": [
+        "BS Electrical Engineering",
+        "BS Mechanical Engineering",
+        "BS Chemical Engineering",
+        "BS Metallurgy & Material Engineering",
+        "BS Computer Science",
+        "BS Physics"
+      ],
+      "fees_url": "https://admissions.pieas.edu.pk/Academic_Rules/fee_structure.html",
+      "fees": [
+        { "label": "Admission Application Fee", "amount": 3500, "currency": "PKR", "frequency": "one_time" },
+        { "label": "Admission Charges (Non-Refundable)", "amount": 35000, "currency": "PKR", "frequency": "one_time" },
+        { "label": "University Security Fee (Refundable)", "amount": 25000, "currency": "PKR", "frequency": "one_time" },
+        { "label": "Tuition Fee (Per Credit Hour)", "amount": 4000, "currency": "PKR", "frequency": "per_credit_hour" },
+        { "label": "IT Services (Per Regular Semester)", "amount": 15000, "currency": "PKR", "frequency": "per_semester" },
+        { "label": "University Services (Per Regular Semester)", "amount": 16000, "currency": "PKR", "frequency": "per_semester" }
+      ]
+    },
+    {
+      "university_id": "uni_institute_of_business_management",
+      "programs_url": "https://iobm.edu.pk/program-search/",
+      "programs": [
+        "BBA",
+        "BS Accounting & Finance",
+        "BS Artificial Intelligence",
+        "BS Computer Engineering",
+        "BS Computer Science",
+        "BS Data Science",
+        "BS Economics",
+        "BS Media & Communication Studies",
+        "BS Psychology",
+        "BS Software Engineering",
+        "BS Supply Chain Management",
+        "BS Business Analytics"
+      ],
+      "fees_url": "https://iobm.edu.pk/fee-structure/",
+      "fees": [
+        { "label": "Admission Fee (Non-Refundable)", "amount": 50000, "currency": "PKR", "frequency": "one_time" },
+        { "label": "Registration Fee (All Bachelor's Programs)", "amount": 10000, "currency": "PKR", "frequency": "per_semester" },
+        { "label": "Tuition Fee (Per Credit Hour)", "amount": 8910, "currency": "PKR", "frequency": "per_credit_hour" },
+        { "label": "Tuition Fee Full Load (Per Semester)", "amount": 160380, "currency": "PKR", "frequency": "per_semester" }
+      ]
+    },
+    {
+      "university_id": "uni_institute_of_space_technology",
+      "programs_url": "https://www.ist.edu.pk/academics?page=212&section=undergraduate-programs",
+      "programs": [
+        "BS Aerospace Engineering",
+        "BS Space Sciences",
+        "BS Remote Sensing and GIS",
+        "BS Physics",
+        "BS Avionic Engineering",
+        "BS Electrical Engineering",
+        "BS Computer Science",
+        "BS Artificial Intelligence",
+        "BS Data Science",
+        "BS Metallurgy & Material Engineering",
+        "BS Mechanical Engineering",
+        "BS Mathematics",
+        "BS Biotechnology"
+      ],
+      "fees_url": "https://www.ist.edu.pk/admission?page=54&section=fee-structure-bs-programs",
+      "fees": [
+        { "label": "Application Processing Fee", "amount": 3000, "currency": "PKR", "frequency": "one_time" },
+        { "label": "Admission Fee (All BS Programs)", "amount": 35000, "currency": "PKR", "frequency": "one_time" },
+        { "label": "Total One Time Charges (All BS Programs)", "amount": 49000, "currency": "PKR", "frequency": "one_time" },
+        { "label": "Service & Smart Campus Charges", "amount": 10890, "currency": "PKR", "frequency": "per_semester" },
+        { "label": "Tuition Fee (Engineering Programs)", "amount": 151534, "currency": "PKR", "frequency": "per_semester" },
+        { "label": "Tuition Fee (Computing Programs: CS / AI / DS / SE)", "amount": 127962, "currency": "PKR", "frequency": "per_semester" }
+      ]
+    },
+    {
+      "university_id": "uni_forman_christian_college",
+      "programs_url": "https://www.fccollege.edu.pk/bs-programs/",
+      "programs": [
+        "BS Biotechnology",
+        "BBA",
+        "BS Computer Science",
+        "BS Biology",
+        "BS Chemistry",
+        "BS Economics",
+        "BS Education",
+        "BS English",
+        "BS Environmental Science",
+        "BS Geography",
+        "BS History",
+        "BS Mass Communication",
+        "BS Mathematics",
+        "BS Microbiology",
+        "BS Physics",
+        "BS Political Science",
+        "BS Psychology",
+        "BS Public Administration",
+        "BS Islamic Studies",
+        "BS Sociology",
+        "BS Statistics",
+        "BS Urdu",
+        "Doctor of Pharmacy (Pharm-D)"
+      ],
+      "fees_url": "https://www.fccollege.edu.pk/tuition-fee/",
+      "fees": [
+        { "label": "Admission Fee", "amount": 35000, "currency": "PKR", "frequency": "one_time" },
+        { "label": "Security Deposit (Refundable)", "amount": 35000, "currency": "PKR", "frequency": "one_time" },
+        { "label": "BS / BST Semester Tuition Fee", "amount": 317500, "currency": "PKR", "frequency": "per_semester" },
+        { "label": "BS Computer Science / BBA Semester Tuition Fee", "amount": 412500, "currency": "PKR", "frequency": "per_semester" }
+      ]
+    },
+    {
+      "university_id": "uni_ned_university_of_engineering_and_technology",
+      "programs_url": "https://www.neduet.edu.pk/academic_programmes",
+      "programs": [
+        "BE Civil Engineering",
+        "BE Petroleum Engineering",
+        "Bachelor of Architecture",
+        "BE Mechanical Engineering",
+        "BE Textile Engineering",
+        "BE Industrial Engineering",
+        "BE Electrical Engineering",
+        "BE Computer Engineering",
+        "BE Electronic Engineering",
+        "BE Telecommunication Engineering",
+        "BE Chemical Engineering",
+        "BE Material Engineering",
+        "BE Metallurgy & Material Engineering",
+        "BE Biomedical Engineering",
+        "BE Food Engineering",
+        "BE Software Engineering",
+        "BS Computer Science",
+        "BS Artificial Intelligence",
+        "BS Data Science",
+        "BS Cyber Security",
+        "BS Chemistry",
+        "BS Physics",
+        "BS English",
+        "BS Management Sciences"
+      ],
+      "fees_url": "https://www.neduet.edu.pk/admission",
+      "fees": [
+        { "label": "Pre-Admission Entry Test (PAET) Fee", "amount": 5300, "currency": "PKR", "frequency": "one_time" },
+        { "label": "Self-Finance (Regular) Category Fee", "amount": 916700, "currency": "PKR", "frequency": "one_time" },
+        { "label": "Self-Finance (Sponsor) Category Fee", "amount": 1133000, "currency": "PKR", "frequency": "one_time" }
+      ]
+    }
+  ]
+}

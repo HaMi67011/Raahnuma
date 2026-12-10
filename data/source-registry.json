@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-02T12:51:47.547Z",
+  "sources": [
+    {
+      "id": "hec-recognized-universities",
+      "name": "HEC Recognized Universities",
+      "url": "https://www.hec.gov.pk/english/universities/pages/recognised.aspx",
+      "source_type": "hec_universities",
+      "university_id": null,
+      "enabled": true,
+      "schedule": "yearly",
+      "content_type": "html",
+      "official": true,
+      "allowed_hosts": [
+        "hec.gov.pk"
+      ],
+      "selectors": {
+        "content": ".card-info-container, main, body",
+        "rows": ".university-content-control",
+        "name": ".desc",
+        "province": ".card-actions li"
+      },
+      "patterns": {},
+      "robots_policy": {
+        "respect": true,
+        "user_agent": "RaahnumaSourceBot/1.0 (HEC admissions catalog)",
+        "request_delay_ms": 2000
+      },
+      "fetch_state": {
+        "etag": null,
+        "last_modified": "Mon, 30 Nov 2026 16:20:30 GMT",
+        "last_checked_at": "2026-11-30T16:20:33.153Z",
+        "content_hash": "813f3c0380b3317b3b530fc4c03342d8581a45b38d1af8694b40b905e67fa668"
+      }
+    },
+    {
+      "id": "hec-revised-curricula",
+      "name": "HEC Revised Curriculum",
+      "url": "https://www.hec.gov.pk/english/services/universities/RevisedCurricula/Pages/default.aspx",
+      "source_type": "hec_curricula",
+      "university_id": null,
+      "enabled": true,
+      "schedule": "yearly",
+      "content_type": "html",
+      "official": true,
+      "allowed_hosts": [
+        "hec.gov.pk"
+      ],
+      "selectors": {
+        "content": ".ms-rte-layoutszone-inner, main, body",
+        "revision_heading": "h1, h2, h3, h4, strong, p",
+        "discipline_links": "table a"
+      },
+      "patterns": {
+        "revision": "CURRICULA REVISED IN\\s+(\\d{4}-\\d{2,4})",
+        "degree_levels": "\\((?:AD|BS|BBA|BSc|BSN|BSM|MS|MPhil|M\\.Phil|M\\.Arch|LLB|L\\.L\\.B|Pharm\\.D|POST RN)[^)]*\\)"
+      },
+      "robots_policy": {
+        "respect": true,
+        "user_agent": "RaahnumaSourceBot/1.0 (HEC admissions catalog)",
+        "request_delay_ms": 2000
+      },
+      "fetch_state": {
+        "etag": null,
+        "last_modified": "Mon, 30 Nov 2026 16:20:36 GMT",
+        "last_checked_at": "2026-11-30T16:20:36.876Z",
+        "content_hash": "724754851e40ca8a85b410d0c2928ba29d7011a3c744dc1f30752b9749419d41"
+      }
+    },
+    {
+      "id": "nust-ug-admissions",
+      "name": "NUST Undergraduate Admissions",
+      "url": "https://ugadmissions.nust.edu.pk/",
+      "source_type": "university_admissions",
+      "university_id": "nust",
+      "enabled": true,
+      "schedule": "yearly",
+      "content_type": "html",
+      "official": true,
+      "allowed_hosts": [
+        "nust.edu.pk"
+      ],
+      "selectors": {
+        "content": "main, .container, body",
+        "program_links": "a[href]",
+        "page_heading": "#tophead",
+        "deadline_rows": ".body-NewReg-NET-closed, .body-NewReg-SAT-closed, .body-login-sat"
+      },
+      "patterns": {
+        "date": "\\b\\d{1,2}[-/ ](?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)[-/ ,]+\\d{4}\\b"
+      },
+      "robots_policy": {
+        "respect": true,
+        "user_agent": "RaahnumaSourceBot/1.0 (NUST admissions catalog)",
+        "request_delay_ms": 2000
+      },
+      "fetch_state": {
+        "etag": null,
+        "last_modified": null,
+        "last_checked_at": "2026-11-30T16:20:41.131Z",
+        "content_hash": "da93c19f9bebd3cda4b7199037c993c8d3b8e047063d5c3c952d384bc85f52b5"
+      }
+    },
+    {
+      "id": "nust-undergraduate-programs",
+      "name": "NUST Undergraduate Programs",
+      "url": "https://nust.edu.pk/admissions/undergraduates/",
+      "source_type": "university_admissions",
+      "university_id": "nust",
+      "enabled": true,
+      "schedule": "yearly",
+      "content_type": "html",
+      "official": true,
+      "allowed_hosts": [
+        "nust.edu.pk"
+      ],
+      "selectors": {
+        "content": "main, article, body",
+        "program_links": "a[href]"
+      },
+      "patterns": {},
+      "robots_policy": {
+        "respect": true,
+        "user_agent": "RaahnumaSourceBot/1.0 (NUST admissions catalog)",
+        "request_delay_ms": 2000
+      },
+      "fetch_state": {
+        "etag": null,
+        "last_modified": "Mon, 30 Nov 2026 15:12:50 GMT",
+        "last_checked_at": "2026-11-30T16:20:46.873Z",
+        "content_hash": "d10fbf2acd618f80754631c4109f22f5437a9535e82917df237a9be7f2a40efb"
+      }
+    },
+    {
+      "id": "fast-nu-admissions",
+      "name": "FAST-NUCES Admissions",
+      "url": "https://www.nu.edu.pk/admissions/",
+      "source_type": "university_admissions",
+      "university_id": "fast_nu",
+      "enabled": true,
+      "schedule": "yearly",
+      "content_type": "html",
+      "official": true,
+      "allowed_hosts": [
+        "nu.edu.pk"
+      ],
+      "selectors": {
+        "content": "main, #content, body",
+        "program_links": "a[href]",
+        "deadline_rows": "table tr, p, li"
+      },
+      "patterns": {},
+      "robots_policy": {
+        "respect": true,
+        "user_agent": "RaahnumaSourceBot/1.0 (FAST-NUCES admissions catalog)",
+        "request_delay_ms": 2000
+      },
+      "fetch_state": {
+        "etag": null,
+        "last_modified": null,
+        "last_checked_at": null,
+        "content_hash": null
+      }
+    },
+    {
+      "id": "fast-nu-programs-offered",
+      "name": "FAST-NUCES Programs Offered",
+      "url": "https://www.nu.edu.pk/Admissions/ProgramOffered",
+      "source_type": "university_admissions",
+      "university_id": "fast_nu",
+      "enabled": true,
+      "schedule": "yearly",
+      "content_type": "html",
+      "official": true,
+      "allowed_hosts": [
+        "nu.edu.pk"
+      ],
+      "selectors": {
+        "content": "main, #content, body",
+        "program_links": "a[href]",
+        "deadline_rows": "table tr, p, li"
+      },
+      "patterns": {},
+      "robots_policy": {
+        "respect": true,
+        "user_agent": "RaahnumaSourceBot/1.0 (FAST-NUCES admissions catalog)",
+        "request_delay_ms": 2000
+      },
+      "fetch_state": {
+        "etag": null,
+        "last_modified": null,
+        "last_checked_at": "2026-11-30T16:20:54.400Z",
+        "content_hash": "5e3d6b8c64bfc5090b3f315c699e37200b7c793ec863f8fcbb1bc56c6508fec3"
+      }
+    },
+    {
+      "id": "fast-nu-admission-schedule",
+      "name": "FAST-NUCES Admission Schedule",
+      "url": "https://nu.edu.pk/admissions/schedule",
+      "source_type": "university_admissions",
+      "university_id": "fast_nu",
+      "enabled": true,
+      "schedule": "yearly",
+      "content_type": "html",
+      "official": true,
+      "allowed_hosts": [
+        "nu.edu.pk"
+      ],
+      "selectors": {
+        "content": "main, #content, body",
+        "program_links": "a[href]",
+        "deadline_rows": "table tr, p, li"
+      },
+      "patterns": {},
+      "robots_policy": {
+        "respect": true,
+        "user_agent": "RaahnumaSourceBot/1.0 (FAST-NUCES admissions catalog)",
+        "request_delay_ms": 2000
+      },
+      "fetch_state": {
+        "etag": null,
+        "last_modified": null,
+        "last_checked_at": "2026-11-30T16:20:57.723Z",
+        "content_hash": "9907677c0d7bcdd0eafff5152cb3a160b634559b800c2d63a66a23636e58d57f"
+      }
+    },
+    {
+      "id": "nust-undergraduate-program-list",
+      "name": "NUST Undergraduate Programs and Institutions",
+      "url": "https://nust.edu.pk/admissions/undergraduates/list-of-ug-programmes-and-institutions/",
+      "source_type": "university_admissions",
+      "university_id": "nust",
+      "enabled": true,
+      "schedule": "yearly",
+      "content_type": "html",
+      "official": true,
+      "allowed_hosts": [
+        "nust.edu.pk"
+      ],
+      "selectors": {
+        "content": "main, article, .entry-content, body",
+        "program_links": "a[href]",
+        "deadline_rows": "table tr, p, li"
+      },
+      "patterns": {},
+      "robots_policy": {
+        "respect": true,
+        "user_agent": "RaahnumaSourceBot/1.0 (NUST admissions catalog)",
+        "request_delay_ms": 2000
+      },
+      "fetch_state": {
+        "etag": null,
+        "last_modified": "Mon, 30 Nov 2026 16:15:24 GMT",
+        "last_checked_at": "2026-11-30T16:21:02.550Z",
+        "content_hash": "5a64c3060f97434a2eaa7e76e2a3f23899c97a9cb0e1ee72e20129a11d5193a1"
+      }
+    },
+    {
+      "id": "uet-lahore-spring-2027-admissions",
+      "name": "UET Lahore Spring 2027 Non-ECAT Admissions",
+      "url": "https://admission.uet.edu.pk/news/91",
+      "source_type": "university_admissions",
+      "university_id": "uet_lahore",
+      "enabled": true,
+      "schedule": "yearly",
+      "content_type": "html",
+      "official": true,
+      "allowed_hosts": [
+        "uet.edu.pk"
+      ],
+      "selectors": {
+        "content": "main, .container, body",
+        "program_links": "a[href]",
+        "deadline_rows": "table tr, p, .program-application-deadline, .news-content"
+      },
+      "patterns": {},
+      "robots_policy": {
+        "respect": true,
+        "user_agent": "RaahnumaSourceBot/1.0 (UET Lahore admissions catalog)",
+        "request_delay_ms": 2000
+      },
+      "verified_snapshot": {
+        "path": "source-snapshots/uet-lahore-spring-2027.html",
+        "sha256": "f260974fe83586a6d53f015536629416a66190b4b6d46676183a6d831b995142",
+        "retrieved_at": "2026-11-27T19:41:52.000Z",
+        "source_url": "https://admission.uet.edu.pk/news/91",
+        "robots_status": "not_found",
+        "verification_method": "normalized_official_text",
+        "notes": "Normalized from the official UET Lahore Spring 2027 admissions page after its live HTTPS endpoint failed Node certificate validation. Used only after a live network fetch failure; TLS verification remains enabled."
+      },
+      "fetch_state": {
+        "etag": null,
+        "last_modified": null,
+        "last_checked_at": "2026-11-30T16:21:07.734Z",
+        "content_hash": "baa871fd0f7f74cc150bcc708af0060524cf32bce532bb4f9357bc45f8b35fcc"
+      }
+    },
+    {
+      "id": "uet-lahore-undergraduate-admissions",
+      "name": "UET Lahore Undergraduate Admissions",
+      "url": "https://admission.uet.edu.pk/program/1",
+      "source_type": "university_admissions",
+      "university_id": "uet_lahore",
+      "enabled": true,
+      "schedule": "yearly",
+      "content_type": "html",
+      "official": true,
+      "allowed_hosts": [
+        "uet.edu.pk"
+      ],
+      "selectors": {
+        "content": "main, .container, body",
+        "program_links": "a[href]",
+        "program_options": "select option",
+        "deadline_rows": "table tr, p, .program-application-deadline"
+      },
+      "patterns": {
+        "closing_merit": "(?:closing merit|minimum aggregate)[^0-9]{0,40}(\\d{1,3}(?:\\.\\d{1,2})?)\\s*(?:/|out of)\\s*(100)"
+      },
+      "robots_policy": {
+        "respect": true,
+        "user_agent": "RaahnumaSourceBot/1.0 (UET Lahore admissions catalog)",
+        "request_delay_ms": 2000
+      },
+      "fetch_state": {
+        "etag": null,
+        "last_modified": null,
+        "last_checked_at": "2026-11-30T16:21:12.423Z",
+        "content_hash": "6b3647e7cf510a3adb54d7555fbdd037c358e97230615f945c5818d9d6847618"
+      }
+    },
+    {
+      "id": "acca-qualification-structure",
+      "name": "ACCA Global — The ACCA Qualification",
+      "url": "https://www.accaglobal.com/pk/en/qualifications/glance/acca/how.html",
+      "source_type": "hec_curricula",
+      "university_id": null,
+      "enabled": true,
+      "schedule": "yearly",
+      "content_type": "html",
+      "official": true,
+      "allowed_hosts": [
+        "accaglobal.com"
+      ],
+      "selectors": {
+        "content": "main, body"
+      },
+      "patterns": {},
+      "robots_policy": {
+        "respect": true,
+        "user_agent": "RaahnumaSourceBot/1.0 (official qualification catalog)",
+        "request_delay_ms": 2000
+      },
+      "fetch_state": {
+        "etag": null,
+        "last_modified": null,
+        "last_checked_at": null,
+        "content_hash": null
+      }
+    },
+    {
+      "id": "icap-ca-pakistan",
+      "name": "Institute of Chartered Accountants of Pakistan (ICAP)",
+      "url": "https://www.icap.org.pk/",
+      "source_type": "hec_curricula",
+      "university_id": null,
+      "enabled": true,
+      "schedule": "yearly",
+      "content_type": "html",
+      "official": true,
+      "allowed_hosts": [
+        "icap.org.pk"
+      ],
+      "selectors": {
+        "content": "main, body"
+      },
+      "patterns": {},
+      "robots_policy": {
+        "respect": true,
+        "user_agent": "RaahnumaSourceBot/1.0 (official qualification catalog)",
+        "request_delay_ms": 2000
+      },
+      "fetch_state": {
+        "etag": null,
+        "last_modified": null,
+        "last_checked_at": null,
+        "content_hash": null
+      }
+    },
+    {
+      "id": "pmdc-medical-dental",
+      "name": "Pakistan Medical & Dental Council (PMDC)",
+      "url": "https://pmdc.pk/",
+      "source_type": "hec_curricula",
+      "university_id": null,
+      "enabled": true,
+      "schedule": "yearly",
+      "content_type": "html",
+      "official": true,
+      "allowed_hosts": [
+        "pmdc.pk"
+      ],
+      "selectors": {
+        "content": "main, body"
+      },
+      "patterns": {},
+      "robots_policy": {
+        "respect": true,
+        "user_agent": "RaahnumaSourceBot/1.0 (official qualification catalog)",
+        "request_delay_ms": 2000
+      },
+      "fetch_state": {
+        "etag": null,
+        "last_modified": null,
+        "last_checked_at": null,
+        "content_hash": null
+      }
+    }
+  ]
+}

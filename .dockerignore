@@ -1,0 +1,15 @@
+node_modules
+**/node_modules
+**/dist
+**/.next
+**/.turbo
+.git
+.env
+.env.*
+!.env.example
+coverage
+coverage-report.json
+playwright-report
+test-results
+*.log
+.DS_Store
